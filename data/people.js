@@ -35,6 +35,79 @@ const P = {
       ]
     ]
   },
+  "melanie": {
+    "id": "melanie",
+    "name": "Melanie Margery Blair (Shinkle)",
+    "years": "",
+    "place": "",
+    "parents": [],
+    "status": "family",
+    "refs": [
+      "family"
+    ],
+    "note": "Shaun Edward Blair’s wife and mother of Brendan Edward, Lyla Mae and Nolan Matthew Blair. Her own ancestry is intentionally outside the scope of this family history.",
+    "event": "",
+    "audit": "Relationship and name supplied by Shaun; no additional personal details published.",
+    "relationToShaun": "Spouse",
+    "immediateFamily": true
+  },
+  "brendan": {
+    "id": "brendan",
+    "name": "Brendan Edward Blair",
+    "years": "",
+    "place": "",
+    "parents": [
+      "shaun",
+      "melanie"
+    ],
+    "status": "family",
+    "refs": [
+      "family"
+    ],
+    "note": "Son of Shaun Edward Blair and Melanie Margery Blair (Shinkle). His middle name continues the Edward naming tradition in the Blair family.",
+    "event": "",
+    "audit": "Relationship and name supplied by Shaun; no additional personal details published.",
+    "relationToShaun": "Son",
+    "immediateFamily": true
+  },
+  "lyla": {
+    "id": "lyla",
+    "name": "Lyla Mae Blair",
+    "years": "",
+    "place": "",
+    "parents": [
+      "shaun",
+      "melanie"
+    ],
+    "status": "family",
+    "refs": [
+      "family"
+    ],
+    "note": "Daughter of Shaun Edward Blair and Melanie Margery Blair (Shinkle).",
+    "event": "",
+    "audit": "Relationship and name supplied by Shaun; no additional personal details published.",
+    "relationToShaun": "Daughter",
+    "immediateFamily": true
+  },
+  "nolan": {
+    "id": "nolan",
+    "name": "Nolan Matthew Blair",
+    "years": "",
+    "place": "",
+    "parents": [
+      "shaun",
+      "melanie"
+    ],
+    "status": "family",
+    "refs": [
+      "family"
+    ],
+    "note": "Son of Shaun Edward Blair and Melanie Margery Blair (Shinkle).",
+    "event": "",
+    "audit": "Relationship and name supplied by Shaun; no additional personal details published.",
+    "relationToShaun": "Son",
+    "immediateFamily": true
+  },
   "ed": {
     "id": "ed",
     "name": "Edward James Blair",
