@@ -4,6 +4,10 @@ from urllib.parse import unquote,urlsplit
 import json,re,subprocess
 root=Path(__file__).resolve().parents[1]
 errors=[]
+from version_assets import versioned_html
+index_html=(root/"index.html").read_text()
+if versioned_html(index_html)!=index_html:
+    errors.append("Viewer asset versions are stale. Run python scripts/version_assets.py.")
 def load(file,var):
     text=(root/'data'/file).read_text()
     x=re.search(r'const '+var+r'\s*=\s*',text)
