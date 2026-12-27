@@ -35,6 +35,79 @@ const P = {
       ]
     ]
   },
+  "melanie": {
+    "id": "melanie",
+    "name": "Melanie Margery Blair (Shinkle)",
+    "years": "",
+    "place": "",
+    "parents": [],
+    "status": "family",
+    "refs": [
+      "family"
+    ],
+    "note": "Shaun Edward Blair’s wife and mother of Brendan Edward, Lyla Mae and Nolan Matthew Blair. Her own ancestry is intentionally outside the scope of this family history.",
+    "event": "",
+    "audit": "Relationship and name supplied by Shaun; no additional personal details published.",
+    "relationToShaun": "Spouse",
+    "immediateFamily": true
+  },
+  "brendan": {
+    "id": "brendan",
+    "name": "Brendan Edward Blair",
+    "years": "",
+    "place": "",
+    "parents": [
+      "shaun",
+      "melanie"
+    ],
+    "status": "family",
+    "refs": [
+      "family"
+    ],
+    "note": "Son of Shaun Edward Blair and Melanie Margery Blair (Shinkle). His middle name continues the Edward naming tradition in the Blair family.",
+    "event": "",
+    "audit": "Relationship and name supplied by Shaun; no additional personal details published.",
+    "relationToShaun": "Son",
+    "immediateFamily": true
+  },
+  "lyla": {
+    "id": "lyla",
+    "name": "Lyla Mae Blair",
+    "years": "",
+    "place": "",
+    "parents": [
+      "shaun",
+      "melanie"
+    ],
+    "status": "family",
+    "refs": [
+      "family"
+    ],
+    "note": "Daughter of Shaun Edward Blair and Melanie Margery Blair (Shinkle).",
+    "event": "",
+    "audit": "Relationship and name supplied by Shaun; no additional personal details published.",
+    "relationToShaun": "Daughter",
+    "immediateFamily": true
+  },
+  "nolan": {
+    "id": "nolan",
+    "name": "Nolan Matthew Blair",
+    "years": "",
+    "place": "",
+    "parents": [
+      "shaun",
+      "melanie"
+    ],
+    "status": "family",
+    "refs": [
+      "family"
+    ],
+    "note": "Son of Shaun Edward Blair and Melanie Margery Blair (Shinkle).",
+    "event": "",
+    "audit": "Relationship and name supplied by Shaun; no additional personal details published.",
+    "relationToShaun": "Son",
+    "immediateFamily": true
+  },
   "ed": {
     "id": "ed",
     "name": "Edward James Blair",
@@ -3280,11 +3353,13 @@ const P = {
       "sar1949refs",
       "ancestryJohn1765",
       "matthew1770probate",
-      "robertResearchAddendum"
+      "robertResearchAddendum",
+      "ancestryJacob1815Bond",
+      "blairDNARobertRankinStudy"
     ],
-    "note": "Jacob is named with Martha in the Blandford town birth-register transcript. Their son John appears with a birth date of 18 September 1765; the register also names Reuben, Elizabeth, James, Jacob and Nathan on p. 121. Emily Wilder Leavitt’s 1900 genealogy identifies Jacob (born in Hopkinton, 13 April 1735) as Matthew Blair and Mary Hamilton’s son; it also quotes Martha’s gravestone, reports their seven children and records Jacob’s death on 18 November 1815. The Blandford Historical Society’s family account says Jacob and his son Reuben served during the American Revolution; their individual military service records have not been independently located. The branch lived through the transition from British colonial rule to the United States. We have confirmed this historical household from a municipal transcript; whether Jacob was Shaun’s ancestor still depends on the younger John bridge. The signed 1949 application and older John’s matching birth register substantially strengthen the connection from this household to the Indiana family, though the Bible and contemporary records cited in 1949 have not yet been inspected. Matthew Blair’s original 1770 will expressly names Jacob as his son and appoints him guardian of Adam. The historical relationship to Matthew is directly supported by that record; the overall descent remains conditional on other generational links.",
+    "note": "Jacob is named with Martha in the Blandford town birth-register transcript. Their son John appears with a birth date of 18 September 1765; the register also names Reuben, Elizabeth, James, Jacob and Nathan on p. 121. Emily Wilder Leavitt’s 1900 genealogy identifies Jacob (born in Hopkinton, 13 April 1735) as Matthew Blair and Mary Hamilton’s son; it also quotes Martha’s gravestone, reports their seven children and records Jacob’s death on 18 November 1815. The Blandford Historical Society’s family account says Jacob and his son Reuben served during the American Revolution; their individual military service records have not been independently located. The branch lived through the transition from British colonial rule to the United States. We have confirmed this historical household from a municipal transcript; whether Jacob was Shaun’s ancestor still depends on the younger John bridge. The signed 1949 application and older John’s matching birth register substantially strengthen the connection from this household to the Indiana family, though the Bible and contemporary records cited in 1949 have not yet been inspected. Matthew Blair’s original 1770 will expressly names Jacob as his son and appoints him guardian of Adam. The historical relationship to Matthew is directly supported by that record; the overall descent remains conditional on other generational links. On 19 December 1815 Reuben and James Blair of Blandford were appointed to administer his estate, posting a $1,000 bond. Their names agree with the children in the Blandford register; the bond itself does not call them sons or name John. The signed original is preserved in the archive.",
     "event": "John’s 1765 birth register; Revolutionary service reported locally",
-    "audit": "Record evidence checked, 25 Dec 2026",
+    "audit": "Original 1815 administration bond examined 27 Dec 2026; Matthew’s will and town register corroborate family context",
     "facts": [
       [
         "FamilySearch ID",
@@ -3309,12 +3384,18 @@ const P = {
       [
         "Connection to Shaun",
         "Conditional on linking the two Johns"
+      ],
+      [
+        "Estate",
+        "19 December 1815: Reuben and James Blair appointed administrators, $1,000 bond"
       ]
     ],
     "gaps": [
       "Locate military service records and Jacob’s probate for additional corroboration.",
       "Verify his own parents against original deeds and vital records.",
-      "Retrieve the original records behind the 1949 SAR application; verify earlier generations independently."
+      "Retrieve the original records behind the 1949 SAR application; verify earlier generations independently.",
+      "Inspect remaining estate papers, distributions and heir releases for John’s name, location and relationship.",
+      "Compare consenting direct male-line Y-DNA results with documented descendants of Jacob, Isaac and Adam; do not use a match alone as proof."
     ],
     "timeline": [
       [
@@ -3408,9 +3489,10 @@ const P = {
       "blairPowers2008",
       "matthew1770probate",
       "blandford1850David",
-      "robertResearchAddendum"
+      "robertResearchAddendum",
+      "blairDNARobertRankinStudy"
     ],
-    "note": "A published Blair genealogy traces Matthew’s early years to Ulster and describes his occupation as weaving, based on land records. In Massachusetts his Presbyterian community disputed Congregational church governance, then established a separate congregation. The local town history preserves the family’s pioneer settlement in Blandford. This is an unusually vivid glimpse into religious convictions and work in colonial life. The expanded FamilySearch tree lists Matthew Blair as a parent of Jacob Blair. It lists the parents as Robert Boyd Blair and Isabella Rankin. Blandford’s historical society identifies Matthew as one of the town’s founders and says he owned two home lots. A photograph of Blandford’s later Congregational church illustrates the setting; it dates from after Matthew’s lifetime and is not his church. This local history reinforces his identity; the signed 1949 application strengthens the conditional descent to Indiana. Leavitt expressly names Jacob as the son of Matthew and Mary in the third-generation account, pp. 57–58; Matthew is shown as Robert’s son. Matthew’s family were pioneers in a community sustained by farming, weaving and church life. His own original 1770 will identifies Jacob as his son and guardian of Adam. The surviving probate inventory lists livestock, farm tools, furniture and books. The 1850 town history calls the immigrant father David, unlike the 1900 family genealogy’s Robert. The will does not resolve Matthew’s parentage.",
+    "note": "A published Blair genealogy traces Matthew’s early years to Ulster and describes his occupation as weaving, based on land records. In Massachusetts his Presbyterian community disputed Congregational church governance, then established a separate congregation. The local town history preserves the family’s pioneer settlement in Blandford. This is an unusually vivid glimpse into religious convictions and work in colonial life. The expanded FamilySearch tree lists Matthew Blair as a parent of Jacob Blair. It lists the parents as Robert Boyd Blair and Isabella Rankin. Blandford’s historical society identifies Matthew as one of the town’s founders and says he owned two home lots. A photograph of Blandford’s later Congregational church illustrates the setting; it dates from after Matthew’s lifetime and is not his church. This local history reinforces his identity; the signed 1949 application strengthens the conditional descent to Indiana. Leavitt expressly names Jacob as the son of Matthew and Mary in the third-generation account, pp. 57–58; Matthew is shown as Robert’s son. Matthew’s family were pioneers in a community sustained by farming, weaving and church life. His own original 1770 will identifies Jacob as his son and guardian of Adam. The surviving probate inventory lists livestock, farm tools, furniture and books. The 1850 town history calls the immigrant father David, unlike the 1900 family genealogy’s Robert. The will does not resolve Matthew’s parentage. The Blair DNA Project reports two incompatible paternal Y-DNA clusters among six participants claiming Robert and Isabella; Matthew-line participants appear in both. Paper pedigrees and possible later paternal-line events must be checked before attributing either profile to Matthew or Robert. No new personal test result has been received.",
     "event": "Weaver and Presbyterian settler",
     "audit": "Original will identifies Jacob as his son; Matthew’s parentage remains provisional",
     "facts": [
@@ -3502,11 +3584,14 @@ const P = {
       "robert1775magazine",
       "robert1869register",
       "robert1877wall",
-      "robertResearchAddendum"
+      "robertResearchAddendum",
+      "ancestryRobert1773Excluded",
+      "blairDNARobertRankinStudy",
+      "ancestryReview20261227"
     ],
-    "note": "The 1900 history describes Robert in Massachusetts before 1720. A 1726 deed transcribed there records a 62-acre Worcester property; he later surveyed roads, served on town committees and sat as a juror. In 1751 he transferred his farm to son Joseph in exchange for care of Robert and his wife in old age. The book identifies Isabella Rankin as his wife, but its proposal that James and Rachel were Robert’s parents is tentative. This is a substantial historical lead, not proof that this was Shaun’s ancestor. The expanded FamilySearch tree lists Robert Boyd Blair as a parent of Matthew Blair. It lists the parents as James Blair (reported lieutenant) and Rachel Catherine Boyd. The Blair Society’s review of Mary Powers’ 2008 revised genealogy dates Robert and Isabella’s immigration to 1718, records eleven children, and reports that Robert had 209 living descendants at his death in 1774. Robert’s family participated in a large Scots-Irish migration into New England. Their family relationships are supported by historical compilations, but a naming conflict remains: the 1850 Gibbs account names the immigrant father of Matthew and the sibling group David, rather than Robert. It does not prove the immigrant Robert’s father was David. Leavitt’s proposal that James and Rachel were Robert’s parents remains hypothetical. The “Boyd” middle name is not verified. The contemporary March 1775 Pennsylvania Magazine death notice independently identifies Robert as an Irish-born Worcester resident aged 91 and reports 209 surviving descendants; it gives a different death date from the 1877 gravestone compilation. Wall expressly identifies Joseph as Robert’s son, but the records do not name Matthew as his son. See the research addendum.",
+    "note": "The 1900 history describes Robert in Massachusetts before 1720. A 1726 deed transcribed there records a 62-acre Worcester property; he later surveyed roads, served on town committees and sat as a juror. In 1751 he transferred his farm to son Joseph in exchange for care of Robert and his wife in old age. The book identifies Isabella Rankin as his wife, but its proposal that James and Rachel were Robert’s parents is tentative. This is a substantial historical lead, not proof that this was Shaun’s ancestor. The expanded FamilySearch tree lists Robert Boyd Blair as a parent of Matthew Blair. It lists the parents as James Blair (reported lieutenant) and Rachel Catherine Boyd. The Blair Society’s review of Mary Powers’ 2008 revised genealogy dates Robert and Isabella’s immigration to 1718, records eleven children, and reports that Robert had 209 living descendants at his death in 1774. Robert’s family participated in a large Scots-Irish migration into New England. Their family relationships are supported by historical compilations, but a naming conflict remains: the 1850 Gibbs account names the immigrant father of Matthew and the sibling group David, rather than Robert. It does not prove the immigrant Robert’s father was David. Leavitt’s proposal that James and Rachel were Robert’s parents remains hypothetical. The “Boyd” middle name is not verified. The contemporary March 1775 Pennsylvania Magazine death notice independently identifies Robert as an Irish-born Worcester resident aged 91 and reports 209 surviving descendants; it gives a different death date from the 1877 gravestone compilation. Wall expressly identifies Joseph as Robert’s son, but the records do not name Matthew as his son. See the research addendum. An Ancestry index result assigning Robert a 1773 death was checked against the original 12 March 1773 guardianship bond. That Robert was a three-year-old son of the deceased Francis Blair of Western, not the immigrant patriarch. John Blair of Western was the guardian and Joseph Blair of Worcester a co-signer; their relationship to the older Robert is not established by this record.",
     "event": "Farm purchase, 1726; town surveyor, 1732",
-    "audit": "Contemporary death notice saved; Robert-to-Matthew relationship remains provisional",
+    "audit": "1773 same-name probate result excluded; Robert-to-Matthew relationship still provisional",
     "facts": [
       [
         "FamilySearch ID",
@@ -3530,7 +3615,8 @@ const P = {
       "The names “Boyd” and precise place of birth are shared-tree claims.",
       "Verify this individual’s identity and parent-child relationship from original or reliable historical evidence.",
       "The 1949 SAR application strengthens the John-to-John bridge; underlying records remain to be inspected.",
-      "Reconcile David versus Robert as father of Matthew’s sibling group and the 1775 notice versus gravestone date. Obtain original deeds and probate identifying Matthew."
+      "Reconcile David versus Robert as father of Matthew’s sibling group and the 1775 notice versus gravestone date. Obtain original deeds and probate identifying Matthew.",
+      "Locate the older Robert’s actual original probate and the 1751 deed; do not confuse with 1773 case 5843 or separate 1837 Worcester documents."
     ]
   },
   "fsL89P49R": {
@@ -3551,7 +3637,8 @@ const P = {
       "blairPowers2008",
       "robert1877wall",
       "isabellaService2025",
-      "robertResearchAddendum"
+      "robertResearchAddendum",
+      "blairDNARobertRankinStudy"
     ],
     "note": "The 1900 family history identifies Isabella as daughter of David Rankin and wife of Robert Blair; a gravestone transcription records her death in February 1765 aged 82, suggesting a birth around 1683 rather than the tree’s 1685. The family arrived in Massachusetts in the early eighteenth century. Alternative parents in FamilySearch require checking. The expanded FamilySearch tree lists Isabella Rankin as a parent of Matthew Blair. It lists the parents as David Nutfield Rankin and Issobell Craig. The updated 2008 genealogy review identifies Isabella as an emigrant with Robert in 1718 and mother of eleven children. Imagine the household’s growth across six decades of colonial life; the 1774 count of descendants was 209, according to the society’s review.",
     "event": "Immigrant household; death 1765",
