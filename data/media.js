@@ -50,7 +50,7 @@ const MEDIA = [
     "title": "Blair Castle, Dalry, Ayrshire",
     "kind": "Historical place • photograph from 2017",
     "source": "blairCastlePhoto",
-    "caption": "North view of the historic Blair estate house, photograph by Rosser1954, 19 Feb. 2017; CC BY-SA 4.0, unchanged Wikimedia preview. Neither this house nor its traditional founder proves Shaun’s descent.",
+    "caption": "North view of the historic Blair estate house, photograph by Rosser1954, 19 Feb. 2017; CC BY-SA 4.0, unchanged Wikimedia preview. Neither this house nor its traditional founder proves the family’s descent.",
     "people": [
       "fsGSKK9NM",
       "fsLJRXGKL",

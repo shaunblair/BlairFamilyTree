@@ -35,7 +35,7 @@ def traverse(id,ancestors=()):
         errors.append(f'ancestor cycle: {ancestors} -> {id}');return
     if id in people:
         for parent in people[id]['parents']:traverse(parent,ancestors+(id,))
-traverse('shaun')
+for id in people:traverse(id)
 for id,s in sources.items():check(s.get('local_path'),id)
 for m in media:
     check(m['image'],m['id'])
