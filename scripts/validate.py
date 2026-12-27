@@ -37,7 +37,9 @@ def traverse(id,ancestors=()):
         for parent in people[id]['parents']:traverse(parent,ancestors+(id,))
 traverse('shaun')
 for id,s in sources.items():check(s.get('local_path'),id)
-for m in media:check(m['image'],m['id'])
+for m in media:
+    check(m['image'],m['id'])
+    if m.get('preview'):check(m['preview'],m['id']+' preview')
 class Parser(HTMLParser):
     def handle_starttag(self,tag,attrs):
         if tag in ('a','img','script','link'):
