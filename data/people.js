@@ -11,7 +11,8 @@ const P = {
     ],
     "status": "family",
     "refs": [
-      "family"
+      "family",
+      "family20261227collateral"
     ],
     "note": "Born 1979 (family account). Husband of Melanie Margery Blair (Shinkle); father of Brendan Edward Blair, Lyla Mae Blair and Nolan Matthew Blair. Edward is established in four successive generations: Don Edward, Edward James, Shaun Edward and Brendan Edward. Bruce’s draft registration gives his middle name as Errinton, not Edward. Edward S. Sears also occurs on Don’s maternal line; a naming connection is possible but not established.",
     "event": "",
@@ -48,7 +49,6 @@ const P = {
     "note": "Shaun Edward Blair’s wife and mother of Brendan Edward, Lyla Mae and Nolan Matthew Blair. Her own ancestry is intentionally outside the scope of this family history.",
     "event": "",
     "audit": "Relationship and name supplied by Shaun; no additional personal details published.",
-    "relationToShaun": "Spouse",
     "immediateFamily": true
   },
   "brendan": {
@@ -67,8 +67,8 @@ const P = {
     "note": "Son of Shaun Edward Blair and Melanie Margery Blair (Shinkle). His middle name continues the Edward naming tradition in the Blair family.",
     "event": "",
     "audit": "Relationship and name supplied by Shaun; no additional personal details published.",
-    "relationToShaun": "Son",
-    "immediateFamily": true
+    "immediateFamily": true,
+    "youngestGeneration": true
   },
   "lyla": {
     "id": "lyla",
@@ -86,8 +86,8 @@ const P = {
     "note": "Daughter of Shaun Edward Blair and Melanie Margery Blair (Shinkle).",
     "event": "",
     "audit": "Relationship and name supplied by Shaun; no additional personal details published.",
-    "relationToShaun": "Daughter",
-    "immediateFamily": true
+    "immediateFamily": true,
+    "youngestGeneration": true
   },
   "nolan": {
     "id": "nolan",
@@ -105,8 +105,8 @@ const P = {
     "note": "Son of Shaun Edward Blair and Melanie Margery Blair (Shinkle).",
     "event": "",
     "audit": "Relationship and name supplied by Shaun; no additional personal details published.",
-    "relationToShaun": "Son",
-    "immediateFamily": true
+    "immediateFamily": true,
+    "youngestGeneration": true
   },
   "ed": {
     "id": "ed",
@@ -124,9 +124,10 @@ const P = {
       "bruceDraft",
       "mooreMarriage",
       "jayObit",
-      "colletsteven"
+      "colletsteven",
+      "family20261227collateral"
     ],
-    "note": "Edward James Blair is the son of Don Edward Blair and Freida May Moore, and the father of Shaun Edward Blair. His paternal grandparents were Bruce Errinton Blair, an Indiana Michigan Electric Co. employee, and F. Pauline Sears; his maternal grandparents were Marion Porter “Pete” Moore and Ercel Mae Tyson. His father’s sister Joyce married Raymond Collet; his father’s brother was Alan Lee Blair. The family name Edward appears in four successive generations: Don Edward, Edward James, Shaun Edward and Brendan Edward. His grandchildren in this tree are Brendan, Lyla and Nolan. His own birthplace, birth year, career and personal memories have not yet been supplied or independently verified; no guess is used.",
+    "note": "Edward James Blair is the son of Don Edward Blair and Freida May Moore, and the father of Shaun Edward Blair and Andrea Blair, and brother of Jenny Lovelace. His paternal grandparents were Bruce Errinton Blair, an Indiana Michigan Electric Co. employee, and F. Pauline Sears; his maternal grandparents were Marion Porter “Pete” Moore and Ercel Mae Tyson. His father’s sister Joyce married Raymond Collet; his father’s brother was Alan Lee Blair. The family name Edward appears in four successive generations: Don Edward, Edward James, Shaun Edward and Brendan Edward. His grandchildren in this tree are Brendan, Lyla and Nolan. His own birthplace, birth year, career and personal memories have not yet been supplied or independently verified; no guess is used.",
     "event": "",
     "audit": "Family testimony / earlier evidence",
     "knownSiblings": [],
@@ -141,7 +142,7 @@ const P = {
       ],
       [
         "Children in this tree",
-        "Shaun Edward Blair"
+        "Shaun Edward Blair and Andrea Blair"
       ],
       [
         "Grandchildren in this tree",
@@ -170,9 +171,10 @@ const P = {
       "denverObitFS",
       "florine1950",
       "charlesBirth",
-      "charlesMarriage"
+      "charlesMarriage",
+      "family20261227collateral"
     ],
-    "note": "Janet Denise Young is Shaun’s mother and the daughter of Denver D. Young, a WWII Navy veteran and Lambertville postmaster, and Florine “Thelma” Janney, an elementary-school music teacher. Her father’s 2007 obituary identifies Janet (under the surname Caygill at that time) and her brother Robert Young. She is the grandmother of Brendan, Lyla and Nolan in this tree. Her own birth details, career and life stories are not yet established; the tree deliberately does not guess.",
+    "note": "Janet Denise Young is the mother of Andrea Blair and Shaun Edward Blair and the daughter of Denver D. Young, a WWII Navy veteran and Lambertville postmaster, and Florine “Thelma” Janney, an elementary-school music teacher. Her father’s 2007 obituary identifies Janet (under the surname Caygill at that time) and her brother Robert Young. She is the grandmother of Brendan, Lyla and Nolan in this tree. Her own birth details, career and life stories are not yet established; the tree deliberately does not guess.",
     "event": "",
     "audit": "Family testimony / earlier evidence",
     "knownSiblings": [
@@ -211,9 +213,10 @@ const P = {
       "census1940blair",
       "colletstuart",
       "colletsteven",
-      "imogeneTribute"
+      "imogeneTribute",
+      "family20261227collateral"
     ],
-    "note": "Shaun confirmed both parents: Bruce and Pauline. The 1940 and 1950 census records identify Don Edward (Don E.) with his parents and sister Joyce Ann; 1950 also records his brother Allen L., listed as Alan Lee in cemetery records. Joyce married Raymond Collet. His middle name Edward is recorded in the 1940 census index. It appears in the following three generations as well. He and Freida maintained connections with both sides of the family: their public condolence on Denver Young’s 2007 obituary, and a February 2026 memorial note for Freida’s aunt Imogene, preserve their family ties. The 1940 and 1950 census records establish his childhood household. His adult career and personal stories remain to be supplied.",
+    "note": "Shaun confirmed both parents: Bruce and Pauline. The 1940 and 1950 census records identify Don Edward (Don E.) with his parents and sister Joyce Ann; 1950 also records his brother Allen L., listed as Alan Lee in cemetery records. Joyce married Raymond Collet. His middle name Edward is recorded in the 1940 census index. It appears in the following three generations as well. He and Freida maintained connections with both sides of the family: their public condolence on Denver Young’s 2007 obituary, and a February 2026 memorial note for Freida’s aunt Imogene, preserve their family ties. The 1940 and 1950 census records establish his childhood household. His adult career and personal stories remain to be supplied. His children recorded in this tree are Edward James Blair and Jenny Lovelace.",
     "event": "",
     "audit": "Family testimony / earlier evidence",
     "knownSiblings": [
@@ -272,9 +275,10 @@ const P = {
       "ancestryMooreMarriage",
       "ancestryErcelMarriage",
       "ancestryPeteDeath",
-      "freidaReview20261227"
+      "freidaReview20261227",
+      "family20261227collateral"
     ],
-    "note": "Freida’s parentage is now independently corroborated. The 1940 census uses Freda May Moore, the 1950 census uses Freida, and her brother Jay’s obituary calls her Frieda Blair and names their parents Marion “Pete” and Ercel Mae Tyson Moore. Siblings include Kay, Walter, Jay and Wilbur. Her father died in 1981, matching Shaun’s recollection. Her aunt Imogene Tyson Benson reached age 101, and aunt Doris Tyson Hummon reached age 100. Freida and Don left a personal tribute to Imogene in February 2026. The original 1950 census image explicitly records Freida as the ten-year-old daughter of Marion P. Moore and Ercel M. Moore. The household also records Jay, Kay, Wilbur and baby Weldon. A later source names Walter instead; do not assume those names identify the same child without further records. This research update extends her Tyson and Pike ancestry to Canada, New York, and Michigan and documents Civil War veteran John Wesley Bowman. See the Freida Moore branch research report.",
+    "note": "Freida’s parentage is now independently corroborated. The 1940 census uses Freda May Moore, the 1950 census uses Freida, and her brother Jay’s obituary calls her Frieda Blair and names their parents Marion “Pete” and Ercel Mae Tyson Moore. Siblings include Kay, Walter, Jay and Wilbur. Her father died in 1981, matching Shaun’s recollection. Her aunt Imogene Tyson Benson reached age 101, and aunt Doris Tyson Hummon reached age 100. Freida and Don left a personal tribute to Imogene in February 2026. The original 1950 census image explicitly records Freida as the ten-year-old daughter of Marion P. Moore and Ercel M. Moore. The household also records Jay, Kay, Wilbur and baby Weldon. A later source names Walter instead; do not assume those names identify the same child without further records. This research update extends her Tyson and Pike ancestry to Canada, New York, and Michigan and documents Civil War veteran John Wesley Bowman. See the Freida Moore branch research report. Her children recorded in this tree are Edward James Blair and Jenny Lovelace.",
     "event": "",
     "audit": "Record evidence checked, 27 Dec 2026",
     "knownSiblings": [
@@ -1311,7 +1315,7 @@ const P = {
       "kin_meryl",
       "merylquaker"
     ],
-    "note": "Blacksmith and farmer. Married Hannah Blackfan in 1786 and bought the Blackfan homestead in 1795. The published family genealogy identifies children Esther Betts (Shaun’s line) and Stephen Betts Jr..",
+    "note": "Blacksmith and farmer. Married Hannah Blackfan in 1786 and bought the Blackfan homestead in 1795. The published family genealogy identifies children Esther Betts (the family’s line) and Stephen Betts Jr..",
     "event": "",
     "audit": "Record evidence checked, 24 Dec 2026"
   },
@@ -2646,7 +2650,7 @@ const P = {
       "francispension1840",
       "francisveteran"
     ],
-    "note": "Reported father of Anthony. Farmer, born 3 December 1759 in the Province of Massachusetts Bay; married Katherine Williams around 1781 at Tarrytown, NY. Died 20 March 1841; buried in Old Peterboro Cemetery. The genealogy lists ten children. A major historical find: the 1835 pension roll lists a Francis Dodge of Madison County as a private in the Massachusetts Line, pensioned at $96 per year. The 1840 federal census of pensioners lists Francis Dodge, age 82, at Smithfield. The Dodge family military compilation matches the veteran to Francis and Catherine of Peterboro by death date and burial. Birth years differ (1756, about 1758, and 1759); the veteran identification is strongly supported, while his descent to Shaun remains provisional.",
+    "note": "Reported father of Anthony. Farmer, born 3 December 1759 in the Province of Massachusetts Bay; married Katherine Williams around 1781 at Tarrytown, NY. Died 20 March 1841; buried in Old Peterboro Cemetery. The genealogy lists ten children. A major historical find: the 1835 pension roll lists a Francis Dodge of Madison County as a private in the Massachusetts Line, pensioned at $96 per year. The 1840 federal census of pensioners lists Francis Dodge, age 82, at Smithfield. The Dodge family military compilation matches the veteran to Francis and Catherine of Peterboro by death date and burial. Birth years differ (1756, about 1758, and 1759); the veteran identification is strongly supported, while his descent to the present-day family remains provisional.",
     "event": "Likely Revolutionary War veteran; $96 annual pension",
     "audit": "Provisional link; further records needed"
   },
@@ -2876,7 +2880,7 @@ const P = {
       "richardimmigrant",
       "nortonanchor"
     ],
-    "note": "Born about 1643, baptized 3 May 1644 in Salem per the compilation, died 13 April 1705. Married Mary Eaton 23 February 1667. Their sons Richard III and William form the two branches connecting Shaun to Edward Norton, Margot Kidder and Wilbur Scoville.",
+    "note": "Born about 1643, baptized 3 May 1644 in Salem per the compilation, died 13 April 1705. Married Mary Eaton 23 February 1667. Their sons Richard III and William form the two branches connecting the family to Edward Norton, Margot Kidder and Wilbur Scoville.",
     "event": "",
     "audit": "Provisional link; further records needed"
   },
@@ -3137,7 +3141,7 @@ const P = {
         "7 January 1851, Ohio (compiled genealogy)"
       ],
       [
-        "Link to Shaun",
+        "Link to the present-day family",
         "Strong documentary support from the signed 1949 SAR application; still conditional pending underlying records."
       ]
     ],
@@ -3223,7 +3227,7 @@ const P = {
         "28 December 1794, unverified"
       ],
       [
-        "Link to Shaun",
+        "Link to the present-day family",
         "Strong documentary support from the 1949 signed application; underlying birth/Bible evidence still needed."
       ]
     ],
@@ -3485,7 +3489,7 @@ const P = {
       "ancestryJacob1815Bond",
       "blairDNARobertRankinStudy"
     ],
-    "note": "Jacob is named with Martha in the Blandford town birth-register transcript. Their son John appears with a birth date of 18 September 1765; the register also names Reuben, Elizabeth, James, Jacob and Nathan on p. 121. Emily Wilder Leavitt’s 1900 genealogy identifies Jacob (born in Hopkinton, 13 April 1735) as Matthew Blair and Mary Hamilton’s son; it also quotes Martha’s gravestone, reports their seven children and records Jacob’s death on 18 November 1815. The Blandford Historical Society’s family account says Jacob and his son Reuben served during the American Revolution; their individual military service records have not been independently located. The branch lived through the transition from British colonial rule to the United States. We have confirmed this historical household from a municipal transcript; whether Jacob was Shaun’s ancestor still depends on the younger John bridge. The signed 1949 application and older John’s matching birth register substantially strengthen the connection from this household to the Indiana family, though the Bible and contemporary records cited in 1949 have not yet been inspected. Matthew Blair’s original 1770 will expressly names Jacob as his son and appoints him guardian of Adam. The historical relationship to Matthew is directly supported by that record; the overall descent remains conditional on other generational links. On 19 December 1815 Reuben and James Blair of Blandford were appointed to administer his estate, posting a $1,000 bond. Their names agree with the children in the Blandford register; the bond itself does not call them sons or name John. The signed original is preserved in the archive.",
+    "note": "Jacob is named with Martha in the Blandford town birth-register transcript. Their son John appears with a birth date of 18 September 1765; the register also names Reuben, Elizabeth, James, Jacob and Nathan on p. 121. Emily Wilder Leavitt’s 1900 genealogy identifies Jacob (born in Hopkinton, 13 April 1735) as Matthew Blair and Mary Hamilton’s son; it also quotes Martha’s gravestone, reports their seven children and records Jacob’s death on 18 November 1815. The Blandford Historical Society’s family account says Jacob and his son Reuben served during the American Revolution; their individual military service records have not been independently located. The branch lived through the transition from British colonial rule to the United States. We have confirmed this historical household from a municipal transcript; whether Jacob was the family’s ancestor still depends on the younger John bridge. The signed 1949 application and older John’s matching birth register substantially strengthen the connection from this household to the Indiana family, though the Bible and contemporary records cited in 1949 have not yet been inspected. Matthew Blair’s original 1770 will expressly names Jacob as his son and appoints him guardian of Adam. The historical relationship to Matthew is directly supported by that record; the overall descent remains conditional on other generational links. On 19 December 1815 Reuben and James Blair of Blandford were appointed to administer his estate, posting a $1,000 bond. Their names agree with the children in the Blandford register; the bond itself does not call them sons or name John. The signed original is preserved in the archive.",
     "event": "John’s 1765 birth register; Revolutionary service reported locally",
     "audit": "Original 1815 administration bond examined 27 Dec 2026; Matthew’s will and town register corroborate family context",
     "facts": [
@@ -3510,7 +3514,7 @@ const P = {
         "Revolutionary service, according to local family account; not independently verified"
       ],
       [
-        "Connection to Shaun",
+        "Connection to the present-day family",
         "Conditional on linking the two Johns"
       ],
       [
@@ -3547,7 +3551,7 @@ const P = {
         "Jacob’s death reported in the family history."
       ]
     ],
-    "evidenceWarning": "The 1765 birth register establishes John’s parentage in this household. Overall descent to Shaun is strongly supported via the later SAR application, but remains conditional until the underlying records are checked."
+    "evidenceWarning": "The 1765 birth register establishes John’s parentage in this household. Overall descent to the present-day family is strongly supported via the later SAR application, but remains conditional until the underlying records are checked."
   },
   "fsLJTR4FT": {
     "id": "fsLJTR4FT",
@@ -3569,7 +3573,7 @@ const P = {
       "sar1949refs",
       "ancestryJohn1765"
     ],
-    "note": "Martha appears with her husband Jacob in the Blandford town birth-register transcript, under the heading Jacob & Martha Blair. Their son John is listed with the birth date 18 September 1765. The 1900 Blair genealogy quotes her gravestone as giving birth on 1 November 1734 at Derry, New Hampshire, and death at Blandford on 5 July 1805. The couple’s seven children are listed in the genealogy, including twins. Martha helped raise a family during the years before and through the American Revolution. Her parents have not been identified. The connection to Shaun depends on proving the identity of the younger John of Indiana. The signed 1949 application and older John’s matching birth register substantially strengthen the connection from this household to the Indiana family, though the Bible and contemporary records cited in 1949 have not yet been inspected.",
+    "note": "Martha appears with her husband Jacob in the Blandford town birth-register transcript, under the heading Jacob & Martha Blair. Their son John is listed with the birth date 18 September 1765. The 1900 Blair genealogy quotes her gravestone as giving birth on 1 November 1734 at Derry, New Hampshire, and death at Blandford on 5 July 1805. The couple’s seven children are listed in the genealogy, including twins. Martha helped raise a family during the years before and through the American Revolution. Her parents have not been identified. The connection to the present-day family depends on proving the identity of the younger John of Indiana. The signed 1949 application and older John’s matching birth register substantially strengthen the connection from this household to the Indiana family, though the Bible and contemporary records cited in 1949 have not yet been inspected.",
     "event": "Gravestone dated 1805 (transcription)",
     "audit": "Record evidence checked, 25 Dec 2026",
     "facts": [
@@ -3594,7 +3598,7 @@ const P = {
       "Locate her original birth record or identify parents; examine gravestone if available.",
       "Retrieve the original records behind the 1949 SAR application; verify earlier generations independently."
     ],
-    "evidenceWarning": "The 1765 birth register establishes John’s parentage in this household. Overall descent to Shaun is strongly supported via the later SAR application, but remains conditional until the underlying records are checked."
+    "evidenceWarning": "The 1765 birth register establishes John’s parentage in this household. Overall descent to the present-day family is strongly supported via the later SAR application, but remains conditional until the underlying records are checked."
   },
   "fsLJRYZCC": {
     "id": "fsLJRYZCC",
@@ -3642,7 +3646,7 @@ const P = {
       ]
     ],
     "gaps": [
-      "Check original deeds and church minutes; his own connection to Shaun remains conditional on the 1949 application’s underlying evidence.",
+      "Check original deeds and church minutes; his own connection to the present-day family remains conditional on the 1949 application’s underlying evidence.",
       "Verify this individual’s identity and parent-child relationship from original or reliable historical evidence.",
       "The 1949 SAR application strengthens the John-to-John bridge; underlying records remain to be inspected."
     ]
@@ -3717,7 +3721,7 @@ const P = {
       "blairDNARobertRankinStudy",
       "ancestryReview20261227"
     ],
-    "note": "The 1900 history describes Robert in Massachusetts before 1720. A 1726 deed transcribed there records a 62-acre Worcester property; he later surveyed roads, served on town committees and sat as a juror. In 1751 he transferred his farm to son Joseph in exchange for care of Robert and his wife in old age. The book identifies Isabella Rankin as his wife, but its proposal that James and Rachel were Robert’s parents is tentative. This is a substantial historical lead, not proof that this was Shaun’s ancestor. The expanded FamilySearch tree lists Robert Boyd Blair as a parent of Matthew Blair. It lists the parents as James Blair (reported lieutenant) and Rachel Catherine Boyd. The Blair Society’s review of Mary Powers’ 2008 revised genealogy dates Robert and Isabella’s immigration to 1718, records eleven children, and reports that Robert had 209 living descendants at his death in 1774. Robert’s family participated in a large Scots-Irish migration into New England. Their family relationships are supported by historical compilations, but a naming conflict remains: the 1850 Gibbs account names the immigrant father of Matthew and the sibling group David, rather than Robert. It does not prove the immigrant Robert’s father was David. Leavitt’s proposal that James and Rachel were Robert’s parents remains hypothetical. The “Boyd” middle name is not verified. The contemporary March 1775 Pennsylvania Magazine death notice independently identifies Robert as an Irish-born Worcester resident aged 91 and reports 209 surviving descendants; it gives a different death date from the 1877 gravestone compilation. Wall expressly identifies Joseph as Robert’s son, but the records do not name Matthew as his son. See the research addendum. An Ancestry index result assigning Robert a 1773 death was checked against the original 12 March 1773 guardianship bond. That Robert was a three-year-old son of the deceased Francis Blair of Western, not the immigrant patriarch. John Blair of Western was the guardian and Joseph Blair of Worcester a co-signer; their relationship to the older Robert is not established by this record.",
+    "note": "The 1900 history describes Robert in Massachusetts before 1720. A 1726 deed transcribed there records a 62-acre Worcester property; he later surveyed roads, served on town committees and sat as a juror. In 1751 he transferred his farm to son Joseph in exchange for care of Robert and his wife in old age. The book identifies Isabella Rankin as his wife, but its proposal that James and Rachel were Robert’s parents is tentative. This is a substantial historical lead, not proof that this was the family’s ancestor. The expanded FamilySearch tree lists Robert Boyd Blair as a parent of Matthew Blair. It lists the parents as James Blair (reported lieutenant) and Rachel Catherine Boyd. The Blair Society’s review of Mary Powers’ 2008 revised genealogy dates Robert and Isabella’s immigration to 1718, records eleven children, and reports that Robert had 209 living descendants at his death in 1774. Robert’s family participated in a large Scots-Irish migration into New England. Their family relationships are supported by historical compilations, but a naming conflict remains: the 1850 Gibbs account names the immigrant father of Matthew and the sibling group David, rather than Robert. It does not prove the immigrant Robert’s father was David. Leavitt’s proposal that James and Rachel were Robert’s parents remains hypothetical. The “Boyd” middle name is not verified. The contemporary March 1775 Pennsylvania Magazine death notice independently identifies Robert as an Irish-born Worcester resident aged 91 and reports 209 surviving descendants; it gives a different death date from the 1877 gravestone compilation. Wall expressly identifies Joseph as Robert’s son, but the records do not name Matthew as his son. See the research addendum. An Ancestry index result assigning Robert a 1773 death was checked against the original 12 March 1773 guardianship bond. That Robert was a three-year-old son of the deceased Francis Blair of Western, not the immigrant patriarch. John Blair of Western was the guardian and Joseph Blair of Worcester a co-signer; their relationship to the older Robert is not established by this record.",
     "event": "Farm purchase, 1726; town surveyor, 1732",
     "audit": "1773 same-name probate result excluded; Robert-to-Matthew relationship still provisional",
     "facts": [
@@ -5177,7 +5181,7 @@ const P = {
       "blandfordMarriage293",
       "blairNEcompiled"
     ],
-    "note": "The user-supplied FamilySearch profile is the earliest named person on this particular surname path. Blair Castle’s own history describes a Norman named Jean Francois receiving the barony in the reign of William the Lion. Official heritage records document the Dalry estate, but the exact origin story and parent links need medieval charter research. The profile’s displayed death place was an impossible anachronism in Missouri, and its similarly named spouse is a placeholder. Do not interpret the reported dates as verified facts or this chain as proof of Norman descent. The expanded FamilySearch tree lists Jean Francois (reported 1st lord of Blair) as a parent of William Francis De Blare (reported 2nd laird). No further identified parents were established in this review. In the 29-generation proposed surname chain, Jean is 28 parent-child steps above Shaun: his theoretical 26th great-grandfather, Edward’s 25th and Don’s 24th. All of those relationship labels are conditional. The 1765 birth and 1790 marriage discoveries make the New England lead more substantial, but do not resolve the Indiana-to-Massachusetts bridge or the Ulster-to-Scottish succession.",
+    "note": "The user-supplied FamilySearch profile is the earliest named person on this particular surname path. Blair Castle’s own history describes a Norman named Jean Francois receiving the barony in the reign of William the Lion. Official heritage records document the Dalry estate, but the exact origin story and parent links need medieval charter research. The profile’s displayed death place was an impossible anachronism in Missouri, and its similarly named spouse is a placeholder. Do not interpret the reported dates as verified facts or this chain as proof of Norman descent. The expanded FamilySearch tree lists Jean Francois (reported 1st lord of Blair) as a parent of William Francis De Blare (reported 2nd laird). No further identified parents were established in this review. In the 29-generation proposed surname chain, Jean is 29 parent-child steps above the youngest generation: their theoretical 27th great-grandfather, Edward’s 25th and Don’s 24th. All of those relationship labels are conditional. The 1765 birth and 1790 marriage discoveries make the New England lead more substantial, but do not resolve the Indiana-to-Massachusetts bridge or the Ulster-to-Scottish succession.",
     "event": "Earliest reported Blair: c.1138",
     "audit": "Shared pedigree: reported relationship, not independently proved",
     "facts": [
@@ -6592,7 +6596,7 @@ const P = {
       "sempillODNB",
       "sempillDNB"
     ],
-    "note": "The Oxford Sempill biography confirms William as father of Robert with his first wife Margaret Montgomery. He held family interests in Renfrewshire and transferred the sheriff’s office to Robert in 1544. His death in 1552 is supported by Oxford. His connection to Shaun is provisional. The expanded FamilySearch tree lists William Sempill, 2nd Lord Sempill as a parent of Robert Sempill, 3rd Lord Sempill. It lists the parents as John Sempill, 1st Lord Sempill and Margaret Colville of Ochiltree.",
+    "note": "The Oxford Sempill biography confirms William as father of Robert with his first wife Margaret Montgomery. He held family interests in Renfrewshire and transferred the sheriff’s office to Robert in 1544. His death in 1552 is supported by Oxford. His connection to the present-day family is provisional. The expanded FamilySearch tree lists William Sempill, 2nd Lord Sempill as a parent of Robert Sempill, 3rd Lord Sempill. It lists the parents as John Sempill, 1st Lord Sempill and Margaret Colville of Ochiltree.",
     "event": "2nd Lord Sempill",
     "audit": "Shared pedigree: reported relationship, not independently proved",
     "facts": [
@@ -6635,7 +6639,7 @@ const P = {
       "sempillODNB",
       "eglintonODNB"
     ],
-    "note": "The Oxford biographies identify Margaret, eldest daughter of Hugh Montgomery and his wife Helen Campbell, as the first wife of William Sempill and mother of Robert. A marriage connecting influential Scottish families, although the much later descent to Shaun remains unproved. The expanded FamilySearch tree lists Margaret Montgomerie as a parent of Robert Sempill, 3rd Lord Sempill. It lists the parents as Hugh Montgomerie, 1st Earl of Eglinton and Helen Campbell.",
+    "note": "The Oxford biographies identify Margaret, eldest daughter of Hugh Montgomery and his wife Helen Campbell, as the first wife of William Sempill and mother of Robert. A marriage connecting influential Scottish families, although the much later descent to the present-day family remains unproved. The expanded FamilySearch tree lists Margaret Montgomerie as a parent of Robert Sempill, 3rd Lord Sempill. It lists the parents as Hugh Montgomerie, 1st Earl of Eglinton and Helen Campbell.",
     "event": "Marriage linking Eglinton and Sempill",
     "audit": "Shared pedigree: reported relationship, not independently proved",
     "facts": [
@@ -6714,7 +6718,7 @@ const P = {
       "expandedJohnFS",
       "johnSempillPeerage"
     ],
-    "note": "A peerage compilation identifies Margaret Colville of Ochiltree as first wife of John Sempill, daughter of Sir Robert Colville and Elizabeth Arnot. Those parents are not yet added from the shared pedigree in this edition. The descent to Shaun is uncertain. The expanded FamilySearch tree lists Margaret Colville of Ochiltree as a parent of William Sempill, 2nd Lord Sempill. No further identified parents were established in this review.",
+    "note": "A peerage compilation identifies Margaret Colville of Ochiltree as first wife of John Sempill, daughter of Sir Robert Colville and Elizabeth Arnot. Those parents are not yet added from the shared pedigree in this edition. The descent to the present-day family is uncertain. The expanded FamilySearch tree lists Margaret Colville of Ochiltree as a parent of William Sempill, 2nd Lord Sempill. No further identified parents were established in this review.",
     "event": "",
     "audit": "Shared pedigree: reported relationship, not independently proved",
     "facts": [
@@ -7268,7 +7272,7 @@ const P = {
       "expandedJohnFS",
       "rossHistory"
     ],
-    "note": "John Ross was a Scottish peer who succeeded his grandfather in 1501. A secondary account notes a visit by King James IV to Halkhead in 1506 and later social occasions with the king. He died in 1513. Neither the profile’s claimed daughter nor the descent to Shaun is established. The expanded FamilySearch tree lists John Ross, 2nd Lord Ross of Halkhead as a parent of Helen Ross. No further identified parents were established in this review.",
+    "note": "John Ross was a Scottish peer who succeeded his grandfather in 1501. A secondary account notes a visit by King James IV to Halkhead in 1506 and later social occasions with the king. He died in 1513. Neither the profile’s claimed daughter nor the descent to the present-day family is established. The expanded FamilySearch tree lists John Ross, 2nd Lord Ross of Halkhead as a parent of Helen Ross. No further identified parents were established in this review.",
     "event": "Royal court acquaintance (historical overview)",
     "audit": "Shared pedigree: reported relationship, not independently proved",
     "facts": [
@@ -7607,5 +7611,43 @@ const P = {
     "gaps": [
       "Find a marriage record identifying Louisa’s parents or maiden-name documentation and a death record. Resolve inconsistent ages."
     ]
+  },
+  "andrea": {
+    "id": "andrea",
+    "name": "Andrea Blair",
+    "years": "",
+    "place": "",
+    "parents": [
+      "ed",
+      "janet"
+    ],
+    "status": "family",
+    "refs": [
+      "family20261227collateral"
+    ],
+    "note": "Sister of Shaun Edward Blair; daughter of Edward James Blair and Janet Denise Young (parentage inferred from the family sibling account).",
+    "event": "",
+    "audit": "Family testimony — 27 December 2026",
+    "immediateFamily": true,
+    "familyOverviewCollateral": true
+  },
+  "jenny": {
+    "id": "jenny",
+    "name": "Jenny Lovelace",
+    "years": "",
+    "place": "",
+    "parents": [
+      "don",
+      "freida"
+    ],
+    "status": "family",
+    "refs": [
+      "family20261227collateral"
+    ],
+    "note": "Daughter of Don Edward Blair and Freida May Moore; sister of Edward James Blair. Her name and relationships were confirmed by family testimony.",
+    "event": "",
+    "audit": "Family testimony — 27 December 2026",
+    "immediateFamily": true,
+    "familyOverviewCollateral": true
   }
 };

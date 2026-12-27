@@ -18,7 +18,7 @@ const K = [
     "fk": 37469,
     "fkRoot": 221419,
     "highlight": true,
-    "note": "The Janney bridge has been independently confirmed by Charles’s original 1882 birth register and 1921 marriage, plus census households. Published Smith and Wilkinson genealogies and later census, marriage and Social Security records support Meryl’s line. The shared couple is Stephen Betts and Hannah Blackfan (children Esther and Stephen Jr.). Janet is Meryl’s fourth cousin once removed; Shaun is her fifth cousin; his children are fifth cousins once removed. This is strongly supported documentary genealogy, not a DNA test or a complete original-record proof of every eighteenth-century link.",
+    "note": "The Janney bridge has been independently confirmed by Charles’s original 1882 birth register and 1921 marriage, plus census households. Published Smith and Wilkinson genealogies and later census, marriage and Social Security records support Meryl’s line. The shared couple is Stephen Betts and Hannah Blackfan (children Esther and Stephen Jr.). Janet is Meryl’s fourth cousin once removed; Janet’s children are fifth cousins, and the youngest generation are fifth cousins once removed. This is strongly supported documentary genealogy, not a DNA test or a complete original-record proof of every eighteenth-century link.",
     "url": "https://famouskin.com/famous-kin-chart.php?kin=37469&name=221419",
     "source": "kin_meryl",
     "evidence": [
@@ -57,7 +57,7 @@ const K = [
     ],
     "fk": 10159,
     "highlight": true,
-    "note": "The two lines split at children Thomas and Deborah Betts. The cited chart begins a generation earlier, with Richard Betts. Twain’s Moore line is separate from Shaun’s paternal Moore branch; no connection between those Moore families is asserted.",
+    "note": "The two lines split at children Thomas and Deborah Betts. The cited chart begins a generation earlier, with Richard Betts. Twain’s Moore line is separate from Freida’s Moore branch; no connection between those Moore families is asserted.",
     "url": "https://famouskin.com/famous-kin-chart.php?kin=10159&name=28884",
     "source": "kin_twain",
     "confidence": "Published relationship lead"
@@ -84,7 +84,7 @@ const K = [
     "fk": 214347,
     "fkRoot": 66210,
     "highlight": true,
-    "note": "The family splits at Thomas and Margery’s sons Jacob (Shaun’s branch) and Joseph (Allison’s branch).",
+    "note": "The family splits at Thomas and Margery’s sons Jacob (the family’s branch) and Joseph (Allison’s branch).",
     "url": "https://famouskin.com/famous-kin-chart.php?kin=214347&name=66210",
     "source": "kin_allison",
     "confidence": "Published relationship lead"
@@ -109,7 +109,7 @@ const K = [
     "fk": 17227,
     "fkRoot": 66210,
     "highlight": true,
-    "note": "Also descended from Joseph Janney, the brother of Shaun’s potential ancestor Jacob Janney.",
+    "note": "Also descended from Joseph Janney, the brother of the family’s proposed ancestor Jacob Janney.",
     "url": "https://famouskin.com/famous-kin-chart.php?kin=17227&name=66210",
     "source": "kin_hepburn",
     "confidence": "Published relationship lead"
@@ -151,7 +151,7 @@ const K = [
     ],
     "fk": 48354,
     "highlight": true,
-    "note": "The maternal Betts line links to the celebrated Christmas poem. This is not an identification with Shaun’s paternal Moore family.",
+    "note": "The maternal Betts line links to the celebrated Christmas poem. This is not an identification with Freida’s Moore family.",
     "url": "https://famouskin.com/famous-kin-chart.php?kin=48354&name=28884",
     "source": "kin_clement",
     "confidence": "Published relationship lead"
@@ -196,7 +196,7 @@ const K = [
     ],
     "fk": 221489,
     "highlight": true,
-    "note": "The cited chart traces Zachariah to Thomas Betts’s later spouse Susanna Field, while Shaun’s line descends from Thomas and first spouse Susannah Stevenson. This gives a half-cousin relationship via Thomas himself.",
+    "note": "The cited chart traces Zachariah to Thomas Betts’s later spouse Susanna Field, while the family’s line descends from Thomas and first spouse Susannah Stevenson. This gives a half-cousin relationship via Thomas himself.",
     "url": "https://famouskin.com/famous-kin-chart.php?kin=221489&name=28884",
     "source": "kin_anna",
     "confidence": "Published relationship lead"
@@ -430,7 +430,7 @@ const K = [
       "Edward Norton"
     ],
     "url": "https://famouskin.com/ahnentafel.php?name=65473+edward+norton",
-    "note": "Paternal Dodge connection: Shaun’s branch runs through Richard III, Norton’s through his brother William. The linked ancestor chart identifies Richard Jr. as no. 2140.",
+    "note": "Paternal Dodge connection: the family’s branch runs through Richard III, Norton’s through his brother William. The linked ancestor chart identifies Richard Jr. as no. 2140.",
     "branch": "dodge",
     "highlight": true,
     "source": "kin_norton",
@@ -549,7 +549,7 @@ const K = [
     "path": [
       "General L. J. Blair"
     ],
-    "relationship": "Brother of your direct ancestor Benjamin F. Blair",
+    "relationship": "Brother of Benjamin F. Blair",
     "branch": "blair",
     "source": "blair1885",
     "note": "The 1885 county history identifies L. J. Blair as a leading local attorney, born 29 December 1829 in Franklin County, Ohio. His family moved to Indiana when he was six. He studied law and was admitted to the bar in 1855; the biography also describes his Civil War-era service. The 1913 county history lists Lucius J. among John and Margaret’s children. A noteworthy close historical relative from the Blair surname itself, not merely a distant celebrity lead.",
@@ -566,7 +566,7 @@ const K = [
     "path": [
       "Imogene Tyson Benson"
     ],
-    "relationship": "Sister of your great-grandmother Ercel Tyson",
+    "relationship": "Sister of Ercel Tyson",
     "branch": "tyson",
     "source": "imogeneObit",
     "note": "Imogene was born at home in Butler in 1924 and graduated from Butler High in 1942. She married William Benson in 1947 and raised four children. She began work in an insurance office in 1963 and retired as manager in 1983. The couple used her inheritance from Bertha to open Circle B Campground in 1965; it expanded across the farm and was sold to KOA in 2018. She remained involved after her husband died and lived to 101, passing in February 2026.",
@@ -587,7 +587,7 @@ const K = [
     "path": [
       "Doris Tyson Hummon"
     ],
-    "relationship": "Sister of your great-grandmother Ercel Tyson",
+    "relationship": "Sister of Ercel Tyson",
     "branch": "tyson",
     "source": "dorisObit",
     "note": "Born May 1919 to Herbert and Bertha Tyson. Married Raymond Hummon in 1947. She spent more than 30 years working at Meadow Haven Nursing Home in Butler and retired in 1987. She lived to 100 and died in September 2019. Her obituary, which includes a portrait, identifies Ercel Moore and Imogene Benson as sisters.",
@@ -650,7 +650,7 @@ const K = [
     ],
     "confidence": "Historical account; descent unproved",
     "relationship": "Possible direct ancestor — unproved",
-    "note": "The Oxford Sempill biography confirms William as father of Robert with his first wife Margaret Montgomery. He held family interests in Renfrewshire and transferred the sheriff’s office to Robert in 1544. His death in 1552 is supported by Oxford. His connection to Shaun is provisional. The expanded FamilySearch tree lists William Sempill, 2nd Lord Sempill as a parent of Robert Sempill, 3rd Lord Sempill. It lists the parents as John Sempill, 1st Lord Sempill and Margaret Colville of Ochiltree."
+    "note": "The Oxford Sempill biography confirms William as father of Robert with his first wife Margaret Montgomery. He held family interests in Renfrewshire and transferred the sheriff’s office to Robert in 1544. His death in 1552 is supported by Oxford. His connection to the present-day family is provisional. The expanded FamilySearch tree lists William Sempill, 2nd Lord Sempill as a parent of Robert Sempill, 3rd Lord Sempill. It lists the parents as John Sempill, 1st Lord Sempill and Margaret Colville of Ochiltree."
   },
   {
     "id": "notable_fsLZ8WWH5",
@@ -703,7 +703,7 @@ const K = [
     ],
     "confidence": "Historical account; descent unproved",
     "relationship": "Possible direct ancestor — unproved",
-    "note": "John Ross was a Scottish peer who succeeded his grandfather in 1501. A secondary account notes a visit by King James IV to Halkhead in 1506 and later social occasions with the king. He died in 1513. Neither the profile’s claimed daughter nor the descent to Shaun is established. The expanded FamilySearch tree lists John Ross, 2nd Lord Ross of Halkhead as a parent of Helen Ross. No further identified parents were established in this review."
+    "note": "John Ross was a Scottish peer who succeeded his grandfather in 1501. A secondary account notes a visit by King James IV to Halkhead in 1506 and later social occasions with the king. He died in 1513. Neither the profile’s claimed daughter nor the descent to the present-day family is established. The expanded FamilySearch tree lists John Ross, 2nd Lord Ross of Halkhead as a parent of Helen Ross. No further identified parents were established in this review."
   },
   {
     "id": "notable_fsGSKK9NM",
@@ -725,7 +725,7 @@ const K = [
     ],
     "confidence": "Historical tradition; descent unproved",
     "relationship": "Possible direct ancestor — unproved",
-    "note": "The user-supplied FamilySearch profile is the earliest named person on this particular surname path. Blair Castle’s own history describes a Norman named Jean Francois receiving the barony in the reign of William the Lion. Official heritage records document the Dalry estate, but the exact origin story and parent links need medieval charter research. The profile’s displayed death place was an impossible anachronism in Missouri, and its similarly named spouse is a placeholder. Do not interpret the reported dates as verified facts or this chain as proof of Norman descent. The expanded FamilySearch tree lists Jean Francois (reported 1st lord of Blair) as a parent of William Francis De Blare (reported 2nd laird). No further identified parents were established in this review. In the 29-generation proposed surname chain, Jean is 28 parent-child steps above Shaun: his theoretical 26th great-grandfather, Edward’s 25th and Don’s 24th. All of those relationship labels are conditional. The 1765 birth and 1790 marriage discoveries make the New England lead more substantial, but do not resolve the Indiana-to-Massachusetts bridge or the Ulster-to-Scottish succession."
+    "note": "The user-supplied FamilySearch profile is the earliest named person on this particular surname path. Blair Castle’s own history describes a Norman named Jean Francois receiving the barony in the reign of William the Lion. Official heritage records document the Dalry estate, but the exact origin story and parent links need medieval charter research. The profile’s displayed death place was an impossible anachronism in Missouri, and its similarly named spouse is a placeholder. Do not interpret the reported dates as verified facts or this chain as proof of Norman descent. The expanded FamilySearch tree lists Jean Francois (reported 1st lord of Blair) as a parent of William Francis De Blare (reported 2nd laird). No further identified parents were established in this review. In the 29-generation proposed surname chain, Jean is 29 parent-child steps above the youngest generation: their theoretical 27th great-grandfather, Edward’s 25th and Don’s 24th. All of those relationship labels are conditional. The 1765 birth and 1790 marriage discoveries make the New England lead more substantial, but do not resolve the Indiana-to-Massachusetts bridge or the Ulster-to-Scottish succession."
   },
   {
     "id": "notable_fsLYM9D4R",
@@ -742,7 +742,7 @@ const K = [
     ],
     "confidence": "Historical account; descent unproved",
     "relationship": "Possible direct ancestor — unproved",
-    "note": "The 1900 history describes Robert in Massachusetts before 1720. A 1726 deed transcribed there records a 62-acre Worcester property; he later surveyed roads, served on town committees and sat as a juror. In 1751 he transferred his farm to son Joseph in exchange for care of Robert and his wife in old age. The book identifies Isabella Rankin as his wife, but its proposal that James and Rachel were Robert’s parents is tentative. This is a substantial historical lead, not proof that this was Shaun’s ancestor. The expanded FamilySearch tree lists Robert Boyd Blair as a parent of Matthew Blair. It lists the parents as James Blair (reported lieutenant) and Rachel Catherine Boyd."
+    "note": "The 1900 history describes Robert in Massachusetts before 1720. A 1726 deed transcribed there records a 62-acre Worcester property; he later surveyed roads, served on town committees and sat as a juror. In 1751 he transferred his farm to son Joseph in exchange for care of Robert and his wife in old age. The book identifies Isabella Rankin as his wife, but its proposal that James and Rachel were Robert’s parents is tentative. This is a substantial historical lead, not proof that this was the family’s ancestor. The expanded FamilySearch tree lists Robert Boyd Blair as a parent of Matthew Blair. It lists the parents as James Blair (reported lieutenant) and Rachel Catherine Boyd."
   },
   {
     "id": "notable_fsLJRYCDG",
@@ -778,7 +778,7 @@ const K = [
     ],
     "confidence": "Historical household supported; service and descent unproved",
     "relationship": "Possible direct ancestor — unproved",
-    "note": "Jacob is named with Martha in the Blandford town birth-register transcript. Their son John appears with a birth date of 18 September 1765; the register also names Reuben, Elizabeth, James, Jacob and Nathan on p. 121. Emily Wilder Leavitt’s 1900 genealogy identifies Jacob (born in Hopkinton, 13 April 1735) as Matthew Blair and Mary Hamilton’s son; it also quotes Martha’s gravestone, reports their seven children and records Jacob’s death on 18 November 1815. The Blandford Historical Society’s family account says Jacob and his son Reuben served during the American Revolution; their individual military service records have not been independently located. The branch lived through the transition from British colonial rule to the United States. We have confirmed this historical household from a municipal transcript; whether Jacob was Shaun’s ancestor still depends on the younger John bridge."
+    "note": "Jacob is named with Martha in the Blandford town birth-register transcript. Their son John appears with a birth date of 18 September 1765; the register also names Reuben, Elizabeth, James, Jacob and Nathan on p. 121. Emily Wilder Leavitt’s 1900 genealogy identifies Jacob (born in Hopkinton, 13 April 1735) as Matthew Blair and Mary Hamilton’s son; it also quotes Martha’s gravestone, reports their seven children and records Jacob’s death on 18 November 1815. The Blandford Historical Society’s family account says Jacob and his son Reuben served during the American Revolution; their individual military service records have not been independently located. The branch lived through the transition from British colonial rule to the United States. We have confirmed this historical household from a municipal transcript; whether Jacob was the family’s ancestor still depends on the younger John bridge."
   },
   {
     "id": "notable_fsLJRYZCC",
@@ -810,7 +810,7 @@ const K = [
       "Sally Blair",
       "Lucius Fairchild"
     ],
-    "note": "As a young man he traveled to California during the Gold Rush. During the Civil War he lost his left arm at Gettysburg; he later served three terms as Wisconsin governor (1866–72), held diplomatic posts in Europe and led veterans’ organizations. The 1887 John Singer Sargent portrait is in the Wisconsin Historical Society collection. Leavitt (1900), p. 90, names Sally and her father James, son of Jacob. If the older John link holds, this is Shaun’s second cousin five times removed. Not yet fully proved.",
+    "note": "As a young man he traveled to California during the Gold Rush. During the Civil War he lost his left arm at Gettysburg; he later served three terms as Wisconsin governor (1866–72), held diplomatic posts in Europe and led veterans’ organizations. The 1887 John Singer Sargent portrait is in the Wisconsin Historical Society collection. Leavitt (1900), p. 90, names Sally and her father James, son of Jacob. If the older John link holds, this is the youngest generation’s second cousin six times removed. Not yet fully proved.",
     "url": "https://legacy.wisconsinhistory.org/Records/Article/CS3267",
     "source": "fairchild1900",
     "evidence": [
@@ -820,7 +820,7 @@ const K = [
       "luciusSargent"
     ],
     "confidence": "Published collateral pedigree; conditional on older John",
-    "relationship": "Proposed 2nd cousin, 5 times removed",
+    "relationship": "Proposed 2nd cousin, 6 times removed",
     "branch": "blair",
     "highlight": true
   },
@@ -836,7 +836,7 @@ const K = [
       "Sally Blair",
       "Cassius Fairchild"
     ],
-    "note": "Born in Ohio, he moved to Wisconsin as a teen and became a businessman, legislator, Union officer and later U.S. marshal. His brother Lucius became governor. Leavitt (1900), p. 90, names Sally and her father James, son of Jacob. If the older John link holds, this is Shaun’s second cousin five times removed. Not yet fully proved.",
+    "note": "Born in Ohio, he moved to Wisconsin as a teen and became a businessman, legislator, Union officer and later U.S. marshal. His brother Lucius became governor. Leavitt (1900), p. 90, names Sally and her father James, son of Jacob. If the older John link holds, this is the youngest generation’s second cousin six times removed. Not yet fully proved.",
     "url": "https://legacy.wisconsinhistory.org/Records/Article/CS3266",
     "source": "fairchild1900",
     "evidence": [
@@ -845,7 +845,7 @@ const K = [
       "blandfordBirth319"
     ],
     "confidence": "Published collateral pedigree; conditional on older John",
-    "relationship": "Proposed 2nd cousin, 5 times removed",
+    "relationship": "Proposed 2nd cousin, 6 times removed",
     "branch": "blair",
     "highlight": true
   }

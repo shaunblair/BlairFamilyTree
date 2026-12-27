@@ -652,7 +652,7 @@ const sources = {
     "title": "Meryl Streep — relationship evidence",
     "type": "Compiled genealogy chart",
     "url": "https://famouskin.com/famous-kin-chart.php?kin=37469&name=221419",
-    "detail": "Generation-by-generation descendant chart hosted by FamousKin. The two branches descend from siblings Esther Betts and Stephen Betts Jr., children of Stephen Betts and Hannah Blackfan. This is the closest celebrity connection currently traced. If the remaining Janney parentage link is verified, Meryl is Janet Denise Young’s fourth cousin once removed, Shaun’s fifth cousin, and his children’s fifth cousin once removed.",
+    "detail": "Generation-by-generation descendant chart hosted by FamousKin. The two branches descend from siblings Esther Betts and Stephen Betts Jr., children of Stephen Betts and Hannah Blackfan. This is the closest celebrity connection currently traced. If the remaining Janney parentage link is verified, Meryl is Janet Denise Young’s fourth cousin once removed; the next two generations are fifth cousins and fifth cousins once removed.",
     "local_path": "Source_Catalog.html#kin_meryl",
     "offline_status": "Citation only — original not saved"
   },
@@ -660,7 +660,7 @@ const sources = {
     "title": "Mark Twain — relationship evidence",
     "type": "Compiled genealogy chart",
     "url": "https://famouskin.com/famous-kin-chart.php?kin=10159&name=28884",
-    "detail": "Generation-by-generation descendant chart hosted by FamousKin. The two lines split at children Thomas and Deborah Betts. The cited chart begins a generation earlier, with Richard Betts. Twain’s Moore line is separate from Shaun’s paternal Moore branch; no connection between those Moore families is asserted.",
+    "detail": "Generation-by-generation descendant chart hosted by FamousKin. The two lines split at children Thomas and Deborah Betts. The cited chart begins a generation earlier, with Richard Betts. Twain’s Moore line is separate from Freida’s Moore branch; no connection between those Moore families is asserted.",
     "local_path": "Source_Catalog.html#kin_twain",
     "offline_status": "Citation only — original not saved"
   },
@@ -668,7 +668,7 @@ const sources = {
     "title": "Allison Janney — relationship evidence",
     "type": "Compiled genealogy chart",
     "url": "https://famouskin.com/famous-kin-chart.php?kin=214347&name=66210",
-    "detail": "Generation-by-generation descendant chart hosted by FamousKin. The family splits at Thomas and Margery’s sons Jacob (Shaun’s branch) and Joseph (Allison’s branch).",
+    "detail": "Generation-by-generation descendant chart hosted by FamousKin. The family splits at Thomas and Margery’s sons Jacob (the family’s branch) and Joseph (Allison’s branch).",
     "local_path": "Source_Catalog.html#kin_allison",
     "offline_status": "Citation only — original not saved"
   },
@@ -676,7 +676,7 @@ const sources = {
     "title": "Katharine Hepburn — relationship evidence",
     "type": "Compiled genealogy chart",
     "url": "https://famouskin.com/famous-kin-chart.php?kin=17227&name=66210",
-    "detail": "Generation-by-generation descendant chart hosted by FamousKin. Also descended from Joseph Janney, the brother of Shaun’s potential ancestor Jacob Janney.",
+    "detail": "Generation-by-generation descendant chart hosted by FamousKin. Also descended from Joseph Janney, the brother of the family’s proposed ancestor Jacob Janney.",
     "local_path": "Source_Catalog.html#kin_hepburn",
     "offline_status": "Citation only — original not saved"
   },
@@ -692,7 +692,7 @@ const sources = {
     "title": "Clement Clarke Moore — relationship evidence",
     "type": "Compiled genealogy chart",
     "url": "https://famouskin.com/famous-kin-chart.php?kin=48354&name=28884",
-    "detail": "Generation-by-generation descendant chart hosted by FamousKin. The maternal Betts line links to the celebrated Christmas poem. This is not an identification with Shaun’s paternal Moore family.",
+    "detail": "Generation-by-generation descendant chart hosted by FamousKin. The maternal Betts line links to the celebrated Christmas poem. This is not an identification with Freida’s Moore family.",
     "local_path": "Source_Catalog.html#kin_clement",
     "offline_status": "Citation only — original not saved"
   },
@@ -708,7 +708,7 @@ const sources = {
     "title": "Anna Wintour — relationship evidence",
     "type": "Compiled genealogy chart",
     "url": "https://famouskin.com/famous-kin-chart.php?kin=221489&name=28884",
-    "detail": "Generation-by-generation descendant chart hosted by FamousKin. The cited chart traces Zachariah to Thomas Betts’s later spouse Susanna Field, while Shaun’s line descends from Thomas and first spouse Susannah Stevenson. This gives a half-cousin relationship via Thomas himself.",
+    "detail": "Generation-by-generation descendant chart hosted by FamousKin. The cited chart traces Zachariah to Thomas Betts’s later spouse Susanna Field, while the family’s line descends from Thomas and first spouse Susannah Stevenson. This gives a half-cousin relationship via Thomas himself.",
     "local_path": "Source_Catalog.html#kin_anna",
     "offline_status": "Citation only — original not saved"
   },
@@ -796,7 +796,7 @@ const sources = {
     "title": "Edward Norton — relationship evidence",
     "type": "Compiled numbered ancestor chart",
     "url": "https://famouskin.com/ahnentafel.php?name=65473+edward+norton",
-    "detail": "Numbered ancestor chart hosted by FamousKin. Paternal Dodge connection: Shaun’s branch runs through Richard III, Norton’s through his brother William. The linked ancestor chart identifies Richard Jr. as no. 2140.",
+    "detail": "Numbered ancestor chart hosted by FamousKin. Paternal Dodge connection: the family’s branch runs through Richard III, Norton’s through his brother William. The linked ancestor chart identifies Richard Jr. as no. 2140.",
     "local_path": "Source_Catalog.html#kin_norton",
     "offline_status": "Citation only — original not saved"
   },
@@ -2548,7 +2548,7 @@ const sources = {
     "title": "Emily W. Leavitt, The Blair Family of New England (1900), p. 90 — Sally Blair and Fairchild sons",
     "type": "Published genealogy",
     "url": "https://www.gilmantonnhhistory.org/ckfinder/userfiles/files/GeneFamily/BlairFamilyNewEngland1900.pdf#page=94",
-    "detail": "Sally Blair, born 11 June 1802, daughter of James Blair (Jacob, Matthew, Robert) and Mercy Howard; married Jairus C. Fairchild 4 Apr 1826. Lists sons Cassius and Lucius. This supports the side branch, conditional on Shaun’s older John bridge.",
+    "detail": "Sally Blair, born 11 June 1802, daughter of James Blair (Jacob, Matthew, Robert) and Mercy Howard; married Jairus C. Fairchild 4 Apr 1826. Lists sons Cassius and Lucius. This supports the side branch, conditional on the older John bridge.",
     "local_path": "Records/BlairFamilyNewEngland1900.pdf#page=94",
     "offline_status": "Local copy / scan / index"
   },
@@ -2775,5 +2775,13 @@ const sources = {
     "detail": "Three newly linked ancestors, documented Tyson and Bowman parentage, original civil and military scans, and unresolved Rose/Ross/Cotton and Moore/Duret evidence.",
     "local_path": "Freida_Moore_Research_Addendum.html",
     "offline_status": "Local research note"
+  },
+  "family20261227collateral": {
+    "title": "Family update — Andrea Blair and Jenny Lovelace",
+    "type": "Family account",
+    "url": "",
+    "detail": "Shaun confirmed Andrea is his sister and Jenny Lovelace is Edward’s sister and the daughter of Don and Freida. Andrea is shown as daughter of Edward and Janet based on the sibling account; no other biographical details were supplied.",
+    "local_path": "Source_Catalog.html#family20261227collateral",
+    "offline_status": "Family research note"
   }
 };

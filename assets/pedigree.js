@@ -1,7 +1,7 @@
 // Pure pedigree geometry shared by the offline viewer and regression tests.
 const CARD_W=176,CARD_H=80,COL=216,ROW=100;
-function layoutPedigree(people,root,depth,allowed,family=false){
- const offset=family?1:0,positions={};
+function layoutPedigree(people,root,depth,allowed){
+ const offset=0,positions={};
  const nodes=[],links=[];let cursor=60,maxDepth=0;
  // A pedigree is drawn by relationship path, not unique ID. Shared ancestors
  // may appear more than once; every parent-child edge remains visible.
@@ -17,26 +17,31 @@ function layoutPedigree(people,root,depth,allowed,family=false){
  }
  const anchor=lay(root,0);
  const familyLinks=[];
- if(family){
-  const mate={id:'melanie',d:0,x:anchor.x,y:anchor.y+ROW};
-  nodes.push(mate);positions.melanie=mate;
-  const children=Object.values(people).filter(p=>p.immediateFamily&&p.parents.includes('shaun')&&p.parents.includes('melanie')).map(p=>p.id);
-  const firstY=Math.max(60,anchor.y+ROW/2-(children.length-1)*ROW/2);
-  const childNodes=children.map((id,i)=>({id,d:-1,x:20,y:firstY+i*ROW}));
-  childNodes.forEach(p=>{nodes.push(p);positions[p.id]=p;});
-  const junctionX=anchor.x-20,center=p=>p.y+CARD_H/2;
-  // The two parents join one child branch. Only Shaun's ancestral links
-  // continue to the right; no Shinkle ancestors are inferred.
-  familyLinks.push('M'+anchor.x+' '+center(anchor)+' H'+junctionX+' V'+center(mate)+' H'+mate.x);
-  if(childNodes.length){
-   const branchX=20+CARD_W+10,unionY=(center(anchor)+center(mate))/2;
-   familyLinks.push('M'+junctionX+' '+unionY+' H'+branchX+' V'+center(childNodes[0]));
-   familyLinks.push('M'+branchX+' '+center(childNodes[0])+' V'+center(childNodes.at(-1)));
-   childNodes.forEach(p=>familyLinks.push('M'+(p.x+CARD_W)+' '+center(p)+' H'+branchX));
-  }
- }
  const width=40+(maxDepth+offset)*COL+CARD_W;
  const height=Math.max(220,...nodes.map(p=>p.y+CARD_H+24));
  return {nodes,links,familyLinks,anchor,positions,maxDepth,offset,width,height};
 }
-if(typeof module!=='undefined'&&module.exports)module.exports={layoutPedigree,CARD_W,CARD_H,COL,ROW};
+
+// Shared overview: begin with every member of the youngest generation.
+// Parents are deduplicated within each column; known siblings share their
+// documented parent cards. A person may recur at different depths.
+function layoutFamilyOverview(people,youngestIds,depth,allowed){
+ const layers=[[...new Set(youngestIds.filter(id=>people[id]&&allowed(id)))]];
+ const siblings=Object.values(people).filter(p=>p.familyOverviewCollateral&&allowed(p.id));
+ for(let d=0;d<depth;d++){
+  const current=layers[d],next=[...new Set(current.flatMap(id=>people[id].parents.filter(allowed)))];
+  if(!next.length)break;
+  for(const p of siblings)if(!current.includes(p.id)&&p.parents.some(id=>allowed(id))&&p.parents.filter(allowed).every(id=>next.includes(id)))current.push(p.id);
+  layers.push(next);
+ }
+ const maxDepth=layers.length-1,maxRows=Math.max(1,...layers.map(l=>l.length));
+ const positions={},nodes=[],links=[],columns=layers.map((ids,d)=>new Map(ids.map((id,i)=>{
+  const p={id,d,x:20+d*COL,y:60+(maxRows-ids.length)*ROW/2+i*ROW};
+  nodes.push(p);positions[id]??=p;return [id,p];
+ })));
+ for(let d=0;d<maxDepth;d++)for(const [id,p] of columns[d])for(const parent of people[id].parents){
+  const q=columns[d+1].get(parent);if(q)links.push([p,q]);
+ }
+ return {nodes,links,familyLinks:[],anchor:{y:60+(maxRows-1)*ROW/2},positions,maxDepth,offset:0,width:40+maxDepth*COL+CARD_W,height:Math.max(220,60+(maxRows-1)*ROW+CARD_H+24)};
+}
+if(typeof module!=='undefined'&&module.exports)module.exports={layoutPedigree,layoutFamilyOverview,CARD_W,CARD_H,COL,ROW};
