@@ -3,6 +3,10 @@
 Private family archive: interactive ancestry, profiles, research notes and historical source documents. This project preserves the December 26, 2026 expanded offline archive as a versioned static web project. The genealogy contains both historical evidence and provisional relationships; being included in the tree is not proof of descent.
 
 ## Open the tree
+
+**[Open the private family tree website](https://blair-family-archive.famousbaron9.chatgpt.site)** — sign in with an authorized account. The website is restricted to the owner and invited viewers; the owner can manage family access through its sharing settings.
+
+### Offline access
 - Download or clone the entire repository, extract if needed, and open **index.html** in any modern browser.
 - No server, package installation, credentials, database, or internet connection is required to view the downloaded site.
 - Browse **Supporting_Records.html** for saved scans, photographs and PDF volumes, **Source_Catalog.html** for the citation catalog, and **Blair_Robert_Research_Addendum.html** for the Robert/Matthew research update.
@@ -33,4 +37,4 @@ For every research update:
 
 ## Privacy and sharing
 
-The archive includes living relatives and personal family information, including younger family members. **Keep the full repository private.** Invite only intended family readers. Do not enable ordinary public GitHub Pages for this archive: even a private repository may serve a publicly accessible Pages site. For a hosted browser experience, use access-controlled hosting or build a separately reviewed, redacted public edition. No hosting configuration is enabled by this project.
+The archive includes living relatives and personal family information, including younger family members. **Keep the full repository private.** Invite only intended family readers. Do not enable ordinary public GitHub Pages for this archive: even a private repository may serve a publicly accessible Pages site. For a hosted browser experience, use access-controlled hosting or build a separately reviewed, redacted public edition. The browser edition is hosted privately outside GitHub Pages at the link above. This repository remains the source of truth. After updating the tree, publish the matching revision to the private website separately; changes to this repository do not automatically deploy.
