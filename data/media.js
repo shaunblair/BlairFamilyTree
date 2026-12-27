@@ -13,7 +13,8 @@ const MEDIA = [
       "johnblair1794"
     ],
     "image": "Images/birth319.jpg",
-    "doc": true
+    "doc": true,
+    "preview": "assets/previews/birth319.jpg"
   },
   {
     "id": "marriage293",
@@ -27,7 +28,8 @@ const MEDIA = [
       "annhenry"
     ],
     "image": "Images/marriage293.jpg",
-    "doc": true
+    "doc": true,
+    "preview": "assets/previews/marriage293.jpg"
   },
   {
     "id": "blandfordPhoto",
@@ -158,7 +160,8 @@ const MEDIA = [
       "mattie"
     ],
     "image": "Records/Freida Moore Research/1960_Herbert_Ross_Tyson_Death_Certificate.jpg",
-    "doc": true
+    "doc": true,
+    "preview": "assets/previews/tyson1960.jpg"
   },
   {
     "id": "tyson1900",
@@ -174,7 +177,8 @@ const MEDIA = [
       "louisapike"
     ],
     "image": "Records/Freida Moore Research/1900_Samuel_Martha_Tyson_Census.jpg",
-    "doc": true
+    "doc": true,
+    "preview": "assets/previews/tyson1900.jpg"
   },
   {
     "id": "tyson1881",
@@ -187,7 +191,8 @@ const MEDIA = [
       "mattie"
     ],
     "image": "Records/Freida Moore Research/1881_Samuel_Tyson_Mattie_Rose_Marriage.jpg",
-    "doc": true
+    "doc": true,
+    "preview": "assets/previews/tyson1881.jpg"
   },
   {
     "id": "bowmanHeadstone",
@@ -199,6 +204,7 @@ const MEDIA = [
       "jwbow"
     ],
     "image": "Records/Freida Moore Research/1903_John_W_Bowman_Union_Headstone_Card.jpg",
-    "doc": true
+    "doc": true,
+    "preview": "assets/previews/bowmanHeadstone.jpg"
   }
 ];

@@ -58,13 +58,25 @@ function el(tag,attrs={},children=[]){const e=document.createElement(tag);for(co
 function badge(p){return el('span',{class:'badge '+p.status},[el('i',{class:'dot'}),label[p.status]])}
 function sourceLink(s){return el('a',{href:s.local_path||'Source_Catalog.html',target:'_blank',rel:'noreferrer',text:s.title+' · '+s.offline_status})}
 
-let activeArchive=null;
-function openArchive(m){activeArchive=m;$('#archiveEntry').hidden=!m.doc;$('#archiveModalImage').style.width='';const dialog=$('#archiveModal'),body=$('#archiveModalBody');$('#archiveModalTitle').textContent=m.title;$('#archiveModalImage').src=m.image;$('#archiveModalImage').alt=m.title+' — '+m.kind;body.classList.remove('zoomed');$('#archiveModalCaption').replaceChildren(document.createTextNode(m.caption+' '),sourceLink(sources[m.source]));if(m.license)$('#archiveModalCaption').append(' · ',el('a',{href:'Source_Catalog.html#blairCastlePhoto',target:'_blank',rel:'noreferrer',text:'CC BY-SA 4.0'}));if(!dialog.open)dialog.showModal();body.scrollTop=0;body.scrollLeft=0;}
-$('#archiveClose').onclick=()=>$('#archiveModal').close();
-$('#archiveFit').onclick=()=>{$('#archiveModalImage').style.width='';$('#archiveModalBody').classList.remove('zoomed');$('#archiveModalBody').scrollTo(0,0)};
-$('#archiveZoom').onclick=()=>{$('#archiveModalImage').style.width='';$('#archiveModalBody').classList.add('zoomed');$('#archiveModalBody').scrollTo(0,0)};
-$('#archiveEntry').onclick=()=>{if(!activeArchive?.doc)return;const body=$('#archiveModalBody');body.classList.add('zoomed');$('#archiveModalImage').style.width='2400px';requestAnimationFrame(()=>body.scrollTo({left:Math.max(0,1260-Math.max(0,body.clientWidth-750)/2),top:activeArchive.id==='birth319'?1810:910}));};
-function archiveFigure(m){const caption=el('figcaption',{},[el('div',{class:'archive-label',text:m.kind}),el('strong',{text:m.title}),el('div',{text:m.caption}),sourceLink(sources[m.source])]);if(m.license)caption.append(' · ',el('a',{href:'Source_Catalog.html#blairCastlePhoto',target:'_blank',rel:'noreferrer',text:'CC BY-SA 4.0'}));return el('figure',{class:'archive-figure'},[el('button',{class:'archive-open',onclick:()=>openArchive(m),'aria-label':'Open image: '+m.title},[el('img',{src:m.image,alt:m.title,loading:'lazy',decoding:'async'}),el('span',{class:'archive-action',text:'Open image · inspect at full resolution'})]),caption]);}
+const archiveViewer=createArchiveViewer();
+function openArchive(m){
+  $('#archiveModalCaption').replaceChildren(document.createTextNode(m.caption+' '),sourceLink(sources[m.source]));
+  if(m.license)$('#archiveModalCaption').append(' · ',el('a',{href:'Source_Catalog.html#blairCastlePhoto',target:'_blank',rel:'noreferrer',text:'CC BY-SA 4.0'}));
+  archiveViewer.open(m);
+}
+function archiveFigure(m){
+  const caption=el('figcaption',{},[el('div',{class:'archive-label',text:m.kind}),el('strong',{text:m.title}),el('div',{text:m.caption}),sourceLink(sources[m.source])]);
+  if(m.license)caption.append(' · ',el('a',{href:'Source_Catalog.html#blairCastlePhoto',target:'_blank',rel:'noreferrer',text:'CC BY-SA 4.0'}));
+  const thumb=el('img',{alt:m.title,loading:'lazy',decoding:'async'});
+  const action=el('span',{class:'archive-action',text:'Open image · inspect at full resolution'});
+  let triedOriginal=!m.preview;
+  thumb.addEventListener('error',()=>{
+    if(!triedOriginal){triedOriginal=true;thumb.src=archiveImageURL(m.image);return;}
+    action.textContent='Preview unavailable · open original or retry';
+  });
+  thumb.src=archiveImageURL(m.preview||m.image);
+  return el('figure',{class:'archive-figure'},[el('button',{class:'archive-open',onclick:()=>openArchive(m),'aria-label':'Open image: '+m.title},[thumb,action]),caption]);
+}
 function personArchive(p){const media=MEDIA.filter(m=>m.people.includes(p.id)&&!(m.id==='ellwoodPortrait'&&p.portrait));if(!media.length)return null;return el('div',{class:'archive-profile'},[el('h3',{text:'Archival images & places'}),...media.map(archiveFigure)]);}
 function renderArchive(){const items=MEDIA.filter(m=>m.people.some(inScope));$('#archiveGalleryPanel').classList.toggle('hidden',!items.length);$('#archiveGallery').replaceChildren(...items.map(archiveFigure));$('#blairDiscovery').classList.toggle('hidden',!['johnblair1794','johnblairOlder','annhenry','fsLH618G4'].some(inScope));}
 

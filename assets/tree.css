@@ -56,3 +56,21 @@
 @media(max-width:430px){.pedigree-nav .zoom{margin-left:auto}.pedigree-current{min-width:120px}.pedigree-help{font-size:10.5px}.toolbar .control:first-child{max-width:100%;width:100%}#branch{max-width:100%;width:100%}}
 
 .profile-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.profile-actions .btn,.profile-actions .plain{font-size:12px;padding:6px 9px;min-height:32px}.profile-actions:has(> .mobile-return:only-child){margin-top:0}@media(max-width:760px){.profile-actions:has(> .mobile-return:only-child){margin-top:8px}}
+
+/* Archive modal: stable fit-area sizing, visible loading/error state, and original-file access. */
+.archive-modal{height:min(93vh,930px);max-height:calc(100vh - 16px)}
+@supports(height:100dvh){.archive-modal{height:min(93dvh,930px);max-height:calc(100dvh - 16px)}}
+.archive-modal-head,.archive-modal-tools,.archive-status-row,.archive-modal-caption{flex:0 0 auto}
+.archive-modal-tools a.plain{display:inline-flex;align-items:center;text-decoration:none}
+.archive-modal-tools [aria-pressed="true"]{background:#d5dfd1;border-color:#829984}
+.archive-modal [hidden]{display:none!important}
+.archive-status-row{display:flex;align-items:center;gap:8px;min-height:36px;padding:5px 20px;background:#f0f3eb;font-size:12px;color:var(--muted);border-bottom:1px solid var(--line)}
+.archive-status-row .archive-error{color:#9b382e;font-weight:600}
+.archive-modal-body{flex:1 1 0;min-height:90px;overflow:auto;overscroll-behavior:contain}
+.archive-modal-body:not(.zoomed){display:grid;grid-template: minmax(0,1fr) / minmax(0,1fr);place-items:center;overflow:hidden}
+.archive-modal-body:not(.zoomed) img{max-width:100%;max-height:100%;width:auto;height:auto;margin:0}
+.archive-modal-body.zoomed{display:block}
+.archive-modal-body.zoomed img{max-width:none;max-height:none;margin:0}
+.archive-modal-caption{max-height:112px}
+@media(max-width:600px){.archive-status-row{padding:5px 12px}.archive-modal-tools a.plain,.archive-modal-tools button.plain{font-size:11px;padding:5px 8px}.archive-modal-caption{max-height:90px}}
+@media(max-height:470px){.archive-modal-caption{max-height:55px}.archive-modal-head h2{font-size:16px}.archive-modal-body{min-height:80px}}
