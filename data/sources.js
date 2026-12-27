@@ -2617,11 +2617,43 @@ const sources = {
     "offline_status": "Local copy / scan / index"
   },
   "robertResearchAddendum": {
-    "title": "Robert and Matthew Blair — research addendum, December 26, 2026",
+    "title": "Robert and Matthew Blair — research addendum, updated December 27, 2026",
     "type": "Research notes and evidence analysis",
     "url": "",
     "detail": "Local synthesis of the newly obtained records, contradictions, and follow-up research. This is not itself an original vital record.",
     "local_path": "Blair_Robert_Research_Addendum.html",
     "offline_status": "Local copy / scan / index"
+  },
+  "ancestryRobert1773Excluded": {
+    "title": "Robert Blair, minor son of Francis Blair — 1773 Worcester County guardianship bond (not Robert c.1683)",
+    "type": "Original probate document; excluded identity",
+    "url": "https://www.ancestry.com/imageviewer/collections/9069/images/100010390_01134?pId=6173547",
+    "detail": "Worcester County Probate Court, case 5843, 12 March 1773, image 1134 of 1162, Ancestry collection 9069. John Blair of Western was guardian of Robert, age three, son of Francis Blair of Western, deceased; Joseph Blair and William McFarland of Worcester also signed the £100 bond. The index incorrectly suggests Robert died in 1773. The actual document concerns a child, not the immigrant patriarch. Adjacent image 1139 concerns a separate 1837 will citation. The record is retained as negative identity evidence, not a parent–child source for the immigrant.",
+    "local_path": "Records/Ancestry%20Review%202026-12-27/1773_Robert_Blair_Guardianship_Bond.jpg",
+    "offline_status": "Local copy / original historical scan"
+  },
+  "ancestryJacob1815Bond": {
+    "title": "Jacob Blair of Blandford — administrator bond, 19 December 1815",
+    "type": "Original probate document",
+    "url": "https://www.ancestry.com/imageviewer/collections/9069/images/007703312_00046?pId=309009",
+    "detail": "Hampden County Probate Court, case 1126, 19 December 1815, image 46 of 1206, Ancestry collection 9069. Reuben and James Blair of Blandford were appointed to administer Jacob Blair’s estate and bound themselves for $1,000. The two names are consistent with the town-register children. The document confirms the deceased’s locality and estate administration; it does not explicitly identify their relationship to Jacob, mention John, or establish the younger John’s identity.",
+    "local_path": "Records/Ancestry%20Review%202026-12-27/1815_Jacob_Blair_Administrator_Bond.jpg",
+    "offline_status": "Local copy / original historical scan"
+  },
+  "blairDNARobertRankinStudy": {
+    "title": "Blair DNA Project — Robert Blair and Isabella Rankin comparative study",
+    "type": "Surname project; comparative research, not a personal DNA result",
+    "url": "https://www.blairdna.com/robert-rankin.html",
+    "detail": "Project analysis updated 5 April 2015. Six reported descendants tested at 25 markers: four through Matthew (Jacob, Isaac and Adam) and two through David. The table puts two Matthew-line testers in a mutually identical group separated from all four other testers by 18 of 25 markers. The other four encompass Matthew and David lines and differ by 0–4 markers. Three of the latter tested 37 markers, differing by 2, 3 or 5. The project interprets the Jacob-line pair as a distinct paternal lineage with a relatively recent shared ancestor; their reported pedigrees require independent verification. Not a result from this family and not proof of Robert’s parentage or the source of the divergence.",
+    "local_path": "Blair_Robert_Research_Addendum.html#dna-review",
+    "offline_status": "Local analysis / citation; original source not saved"
+  },
+  "ancestryReview20261227": {
+    "title": "Ancestry records review — 27 December 2026",
+    "type": "Research notes; scope and evidence audit",
+    "url": "",
+    "detail": "Targeted review of colonial and early American Blair proof gaps using Ancestry probate records and the Blair DNA Project. Two original scans saved. No change to parent–child links; additional sources remain to be reviewed.",
+    "local_path": "Blair_Robert_Research_Addendum.html#ancestry-review",
+    "offline_status": "Local research note"
   }
 };
