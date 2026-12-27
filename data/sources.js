@@ -2655,5 +2655,125 @@ const sources = {
     "detail": "Targeted review of colonial and early American Blair proof gaps using Ancestry probate records and the Blair DNA Project. Two original scans saved. No change to parent–child links; additional sources remain to be reviewed.",
     "local_path": "Blair_Robert_Research_Addendum.html#ancestry-review",
     "offline_status": "Local research note"
+  },
+  "tyson1960": {
+    "title": "Herbert Ross Tyson — Indiana death certificate, 1960",
+    "type": "Original death certificate",
+    "url": "https://www.ancestry.com/imageviewer/collections/60716/images/44494_350877-02134?pid=1790015",
+    "detail": "Indiana certificate 033887, 1960 roll 12. Born November 24, 1883, Indiana; died October 20, 1960, Butler, DeKalb County, age 76. Father Samuel Tyson; mother Mattie Ross. Informant Mrs. Herbert Tyson (wife); not a spouse named Herbert. Occupation auto upholstery trimmer, auto manufacturing. Original certificate takes precedence over inconsistent public tree dates.",
+    "local_path": "Records/Freida Moore Research/1960_Herbert_Ross_Tyson_Death_Certificate.jpg",
+    "offline_status": "Original image saved locally"
+  },
+  "tyson1900": {
+    "title": "Samuel and Martha Tyson household — 1900 U.S. census",
+    "type": "Original census image",
+    "url": "https://www.ancestry.com/imageviewer/collections/7602/images/4118595_00408?pid=1259494",
+    "detail": "Wilmington Township, Butler ward 3, DeKalb County, IN; Grace Street; NARA T623 roll 367, ED 0068, sheet 10B, dwelling 249/family 241. Samuel, head, 38, Michigan, born December 1861, meat cutter; father born English-speaking Canada, mother New York. Martha, wife, 36, born July 1863 Wisconsin, four children, two living. Married 19 years. Sons Herbert (16, born November 1883 Indiana, bicycle-factory assembler) and Burton (15). One household image, not three independent sources.",
+    "local_path": "Records/Freida Moore Research/1900_Samuel_Martha_Tyson_Census.jpg",
+    "offline_status": "Original image saved locally"
+  },
+  "tyson1881": {
+    "title": "Samuel H. Tyson and Mattie/Hattie H. Rose — 1881 Michigan marriage",
+    "type": "Original marriage register",
+    "url": "https://www.ancestry.com/imageviewer/collections/9093/images/41326_342414-00251?pid=1258338",
+    "detail": "St. Joseph County, Michigan, register no. 266, film 22, pp. 254–255. Marriage at Sturgis, May 5, 1881. Both of Butler, Indiana; Samuel H. Tyson, 19, born Michigan, butcher; bride 17, born Wisconsin. Bride appears Mattie/Hattie H. Rose; index Hattie H. Rose. Contrast Ross in Herbert’s 1960 certificate and Marie Cotton in his 1908 marriage index. Her precise birth surname remains unresolved.",
+    "local_path": "Records/Freida Moore Research/1881_Samuel_Tyson_Mattie_Rose_Marriage.jpg",
+    "offline_status": "Original image saved locally"
+  },
+  "tyson1943": {
+    "title": "Samuel H. Tyson — Indiana death certificate, 1943",
+    "type": "Death certificate index",
+    "url": "https://www.ancestry.com/search/collections/60716/records/1401811",
+    "detail": "1943 roll 09; born December 4, 1861, Kalamazoo, Michigan; died August 19, 1943, Butler, Indiana, 81. Father John W. Tyson; mother Louisa Pike; spouse Mattie Tyson. Indexed fields reviewed, original not saved.",
+    "local_path": "Source_Catalog.html#tyson1943",
+    "offline_status": "Local citation and index findings; original image not saved"
+  },
+  "tyson1880": {
+    "title": "John W. and Louisa Tyson household — 1880 U.S. census",
+    "type": "Census index",
+    "url": "https://www.ancestry.com/search/collections/6742/records/45625031",
+    "detail": "Butler, DeKalb County, IN; North Street; NARA T9 roll 273, ED 085, p. 132D, dwelling 332. John W. Tyson, head, 47, born Canada; Louisa M. Tyson, wife, 35, born New York; Samuel, son, 18, born Michigan; John W., 16, Frederick, 12, Ernest, 8. Samuel is explicitly identified as son in the index.",
+    "local_path": "Source_Catalog.html#tyson1880",
+    "offline_status": "Local citation and index findings; original image not saved"
+  },
+  "tyson1870": {
+    "title": "John W. and Louisa Tyson household — 1870 U.S. census",
+    "type": "Census index",
+    "url": "https://www.ancestry.com/search/collections/7163/records/25486432",
+    "detail": "Kalamazoo, Michigan; NARA M593 roll 680, p. 243A, dwelling 1539. John W., 37, Louisa, 29, Sam C. (as indexed), 8, John W., 6, Fred. No family relationships were recorded in this census. Ages and residency support the 1880 household; spellings and ages vary.",
+    "local_path": "Source_Catalog.html#tyson1870",
+    "offline_status": "Local citation and index findings; original image not saved"
+  },
+  "tyson1908": {
+    "title": "Herbert Tyson and Bertha Bowman — 1908 Indiana marriage",
+    "type": "Marriage registration index",
+    "url": "https://www.ancestry.com/search/collections/60282/records/1563698",
+    "detail": "November 28, 1908. Indexed mother of Herbert is Marie Cotton, inconsistent with the original 1881 marriage register and 1960 death certificate. Do not attach parents for Mattie until this discrepancy is resolved; original 1908 entry not inspected.",
+    "local_path": "Source_Catalog.html#tyson1908",
+    "offline_status": "Local citation and index findings; original image not saved"
+  },
+  "bowman1964": {
+    "title": "Bertha Mae Tyson — Indiana death certificate, 1964",
+    "type": "Death certificate index",
+    "url": "https://www.ancestry.com/search/collections/60716/records/961761",
+    "detail": "Born August 18, 1883, Indiana; died June 14, 1964, Auburn, DeKalb County, Indiana. Father John Bowman; mother Lydia Baker. Index inspected; original not saved.",
+    "local_path": "Source_Catalog.html#bowman1964",
+    "offline_status": "Local citation and index findings; original image not saved"
+  },
+  "bowman1900": {
+    "title": "Lydia Baker Bowman and Bertha — 1900 U.S. census",
+    "type": "Census index",
+    "url": "https://www.ancestry.com/search/collections/7602/records/1259254",
+    "detail": "Wilmington, DeKalb County, IN; NARA T623 roll 367, ED 0068, page 8, dwelling 181/family 187. Lydia, head, 39, and Bertha, daughter, 16, student. Bertha records both parents born Ohio.",
+    "local_path": "Source_Catalog.html#bowman1900",
+    "offline_status": "Local citation and index findings; original image not saved"
+  },
+  "bowman1879": {
+    "title": "John W. Bowman and Lydia Baker — 1879 Michigan marriage",
+    "type": "Marriage registration index",
+    "url": "https://www.ancestry.com/search/collections/9093/records/874788",
+    "detail": "Ovid, Clinton County, Michigan, July 3, 1879, no. 2532, film 17. John W. Bowman, 36, and Lydia Baker, 19, both residents of Ovid and born in Ashland County, Ohio. Lydia’s paired index record 3686064 is the same event, not independent proof.",
+    "local_path": "Source_Catalog.html#bowman1879",
+    "offline_status": "Local citation and index findings; original image not saved"
+  },
+  "bowman1850": {
+    "title": "Peter and Sophia Bowman household — 1850 U.S. census",
+    "type": "Census index",
+    "url": "https://www.ancestry.com/search/collections/8054/records/1771769",
+    "detail": "Jackson Township, DeKalb County, Indiana; NARA M432 roll 142, p. 290A, dwelling/family 87. Peter, 33, Sophia, 31, John, 9 (born Ohio), Leonora, 4, plus John S. and Eliza Boots. This census does not specify relationships; it supports but does not prove Peter and Sophia as John’s parents.",
+    "local_path": "Source_Catalog.html#bowman1850",
+    "offline_status": "Local citation and index findings; original image not saved"
+  },
+  "bowmanHeadstone": {
+    "title": "John W. Bowman — U.S. government military headstone card",
+    "type": "Original military headstone card",
+    "url": "https://www.ancestry.com/imageviewer/collections/1195/images/MIUSA1879_113693-00788?pid=169086",
+    "detail": "NARA M1845, RG 92; headstone contract dated August 25, 1903. Private John W. Bowman, Company D, 142nd Indiana Infantry; burial Butler, Indiana; death March 18, 1884. Card at upper left of image. This is a record of his grave and military service, not a portrait.",
+    "local_path": "Records/Freida Moore Research/1903_John_W_Bowman_Union_Headstone_Card.jpg",
+    "offline_status": "Original image saved locally"
+  },
+  "bowmanService": {
+    "title": "John W. Bowman — Union Army service index",
+    "type": "Civil War soldier index",
+    "url": "https://www.ancestry.com/search/collections/1555/records/3016712",
+    "detail": "Indiana Adjutant General roster-based index. Residence Spencerville, Indiana; enlisted October 13, 1864, as private in Company D, 142nd Indiana Infantry; discharged July 14, 1865, Nashville, Tennessee. Cross-check with government headstone card.",
+    "local_path": "Source_Catalog.html#bowmanService",
+    "offline_status": "Local citation and index findings; original image not saved"
+  },
+  "bowmanRegiment": {
+    "title": "142nd Indiana Infantry — regimental history",
+    "type": "Published military history / historical context",
+    "url": "https://www.civilwararchive.com/Unreghst/unininf8.htm",
+    "detail": "Regiment organized in Indianapolis, performed duty at Nashville and participated in the Battle of Nashville. This is unit history, not evidence that John personally fought in the battle.",
+    "local_path": "Source_Catalog.html#bowmanRegiment",
+    "offline_status": "Local citation and index findings; original image not saved"
+  },
+  "freidaReview20261227": {
+    "title": "Freida Moore branch — December 27, 2026 research",
+    "type": "Local research report",
+    "url": "",
+    "detail": "Three newly linked ancestors, documented Tyson and Bowman parentage, original civil and military scans, and unresolved Rose/Ross/Cotton and Moore/Duret evidence.",
+    "local_path": "Freida_Moore_Research_Addendum.html",
+    "offline_status": "Local research note"
   }
 };

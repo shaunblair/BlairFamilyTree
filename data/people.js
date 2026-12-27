@@ -271,11 +271,12 @@ const P = {
       "ancestryMoore1950",
       "ancestryMooreMarriage",
       "ancestryErcelMarriage",
-      "ancestryPeteDeath"
+      "ancestryPeteDeath",
+      "freidaReview20261227"
     ],
-    "note": "Freida’s parentage is now independently corroborated. The 1940 census uses Freda May Moore, the 1950 census uses Freida, and her brother Jay’s obituary calls her Frieda Blair and names their parents Marion “Pete” and Ercel Mae Tyson Moore. Siblings include Kay, Walter, Jay and Wilbur. Her father died in 1981, matching Shaun’s recollection. Her aunt Imogene Tyson Benson reached age 101, and aunt Doris Tyson Hummon reached age 100. Freida and Don left a personal tribute to Imogene in February 2026. The original 1950 census image explicitly records Freida as the ten-year-old daughter of Marion P. Moore and Ercel M. Moore. The household also records Jay, Kay, Wilbur and baby Weldon. A later source names Walter instead; do not assume those names identify the same child without further records.",
+    "note": "Freida’s parentage is now independently corroborated. The 1940 census uses Freda May Moore, the 1950 census uses Freida, and her brother Jay’s obituary calls her Frieda Blair and names their parents Marion “Pete” and Ercel Mae Tyson Moore. Siblings include Kay, Walter, Jay and Wilbur. Her father died in 1981, matching Shaun’s recollection. Her aunt Imogene Tyson Benson reached age 101, and aunt Doris Tyson Hummon reached age 100. Freida and Don left a personal tribute to Imogene in February 2026. The original 1950 census image explicitly records Freida as the ten-year-old daughter of Marion P. Moore and Ercel M. Moore. The household also records Jay, Kay, Wilbur and baby Weldon. A later source names Walter instead; do not assume those names identify the same child without further records. This research update extends her Tyson and Pike ancestry to Canada, New York, and Michigan and documents Civil War veteran John Wesley Bowman. See the Freida Moore branch research report.",
     "event": "",
-    "audit": "Record evidence checked, 25 Dec 2026",
+    "audit": "Record evidence checked, 27 Dec 2026",
     "knownSiblings": [
       "Kay Moore",
       "Walter Moore",
@@ -1924,11 +1925,12 @@ const P = {
       "ancestryMoore1950",
       "ancestryMooreMarriage",
       "ancestryErcelMarriage",
-      "ancestryPeteDeath"
+      "ancestryPeteDeath",
+      "freidaReview20261227"
     ],
-    "note": "Born 23 February 1917 in Wilmington; 1938 marriage identifies Herbert Tyson and Bertha Bowman as her parents. The 1920 census corroborates her childhood home. Married Marion “Pete” Moore in 1938, mother of Freida and her siblings; lived until 2015, age 98. Family remembered her name as Urcel. Her five siblings were Herbert Jr., Leo, Orville, Doris and Imogene. Ercel’s own longevity of 98 years was surpassed by her sisters Doris (100) and Imogene (101); their obituary records independently confirm Herbert Ross Tyson and Bertha Bowman Tyson as parents. The original 1950 census shows her at age 33 with Marion and five children. She later supplied Marion’s death certificate as informant in 1981, a personal connection across two primary records. The paired 1938 marriage index directly names her parents.",
+    "note": "Born 23 February 1917 in Wilmington; 1938 marriage identifies Herbert Tyson and Bertha Bowman as her parents. The 1920 census corroborates her childhood home. Married Marion “Pete” Moore in 1938, mother of Freida and her siblings; lived until 2015, age 98. Family remembered her name as Urcel. Her five siblings were Herbert Jr., Leo, Orville, Doris and Imogene. Ercel’s own longevity of 98 years was surpassed by her sisters Doris (100) and Imogene (101); their obituary records independently confirm Herbert Ross Tyson and Bertha Bowman Tyson as parents. The original 1950 census shows her at age 33 with Marion and five children. She later supplied Marion’s death certificate as informant in 1981, a personal connection across two primary records. The paired 1938 marriage index directly names her parents. Her paternal grandparents are now identified as Samuel Tyson and Martha “Mattie” Tyson; her maternal grandfather John W. Bowman served in the Union Army.",
     "event": "",
-    "audit": "Record evidence checked, 25 Dec 2026",
+    "audit": "Record evidence checked, 27 Dec 2026",
     "knownSiblings": [
       "Herbert Ross Tyson Jr.",
       "Leo Tyson",
@@ -1957,6 +1959,7 @@ const P = {
     "years": "1883–1960",
     "place": "Butler, IN",
     "parents": [
+      "samueltyson",
       "mattie"
     ],
     "status": "documented",
@@ -1969,22 +1972,43 @@ const P = {
       "mooregrave",
       "imogeneObit",
       "dorisObit",
-      "ancestryErcelMarriage"
+      "ancestryErcelMarriage",
+      "tyson1960",
+      "tyson1900",
+      "tyson1908"
     ],
-    "note": "Ercel’s father, independently corroborated by sibling obituaries. His mother appears in cemetery compilations; his father is unknown. Ercel’s 1938 marriage and 1920 census independently confirm this parent-child link; older parentage remains from earlier compilations. Imogene’s 2026 obituary names six children: Herbert Jr., Leo, Orville, Ercel, Doris and Imogene. The family included three particularly long-lived daughters. The 1938 paired Ancestry marriage index of Ercel Mae Tyson and Marion Porter Moore independently indexes their names as her parents (same underlying marriage, not a second event).",
-    "event": "",
-    "audit": "Record evidence checked, 25 Dec 2026",
+    "note": "Ercel’s father. Born November 24, 1883, Indiana; died October 20, 1960, Butler. His original death certificate names Samuel Tyson and Mattie Ross as his parents. At 16 the 1900 census places him with his parents on Grace Street in Butler, working as a bicycle-factory assembler. In later life the death certificate describes him as an auto upholstery trimmer in auto manufacturing. Married Bertha Bowman in 1908. Ercel’s 1938 marriage and 1920 census independently confirm his daughter’s identity; family obituaries name six children and record three notably long-lived daughters: Ercel, Doris and Imogene.",
+    "event": "From bicycle assembly to auto upholstery: two records trace Herbert’s working life across the rise of American manufacturing.",
+    "audit": "Record evidence checked, 27 Dec 2026",
     "knownChildren": [
       "Herbert Ross Tyson Jr.",
       "Leo Tyson",
       "Orville Tyson",
       "Doris Tyson Hummon",
       "Imogene Tyson Benson"
+    ],
+    "facts": [
+      [
+        "Born",
+        "24 November 1883, Indiana"
+      ],
+      [
+        "1900 occupation",
+        "Bicycle-factory assembler, age 16"
+      ],
+      [
+        "Later occupation",
+        "Auto upholstery trimmer"
+      ],
+      [
+        "Died",
+        "20 October 1960, Butler, Indiana"
+      ]
     ]
   },
   "bertha": {
     "id": "bertha",
-    "name": "Bertha Bowman",
+    "name": "Bertha Mae Bowman",
     "years": "1883–1964",
     "place": "Butler, IN",
     "parents": [
@@ -2001,66 +2025,162 @@ const P = {
       "mooregrave",
       "imogeneObit",
       "dorisObit",
-      "ancestryErcelMarriage"
+      "ancestryErcelMarriage",
+      "bowman1964",
+      "bowman1900",
+      "tyson1908"
     ],
-    "note": "Mother of Ercel, corroborated by family obituaries. Parent links from cemetery compilation. Ercel’s 1938 marriage and 1920 census independently confirm this parent-child link; older parentage remains from earlier compilations. Her daughter Imogene’s obituary explains that money Imogene inherited from Bertha helped her and her husband establish Circle B Campground in 1965. That personal detail connects Bertha’s legacy to a family business that continued for more than five decades. The 1938 paired Ancestry marriage index of Ercel Mae Tyson and Marion Porter Moore independently indexes their names as her parents (same underlying marriage, not a second event).",
-    "event": "",
-    "audit": "Record evidence checked, 25 Dec 2026",
+    "note": "Mother of Ercel. Born August 18, 1883, Indiana; died June 14, 1964 in Auburn. The indexed death certificate names John Bowman and Lydia Baker; the 1900 census independently places 16-year-old Bertha, a student, in the home of Lydia, her mother. Married Herbert Tyson November 28, 1908. Ercel’s 1938 marriage and childhood census confirm her own parentage. Her daughter Imogene’s obituary explains that money Imogene inherited from Bertha helped her and her husband establish Circle B Campground in 1965. Bertha’s legacy thus helped launch a family business that continued more than five decades.",
+    "event": "A mother’s legacy helped establish Circle B Campground in 1965.",
+    "audit": "Record evidence checked, 27 Dec 2026",
     "knownChildren": [
       "Herbert Ross Tyson Jr.",
       "Leo Tyson",
       "Orville Tyson",
       "Doris Tyson Hummon",
       "Imogene Tyson Benson"
+    ],
+    "facts": [
+      [
+        "Born",
+        "18 August 1883, Indiana"
+      ],
+      [
+        "1900",
+        "Student, living with her mother Lydia"
+      ],
+      [
+        "Marriage",
+        "28 November 1908, Herbert Tyson"
+      ],
+      [
+        "Died",
+        "14 June 1964, Auburn, Indiana"
+      ]
     ]
   },
   "mattie": {
     "id": "mattie",
-    "name": "Martha “Mattie” Tyson",
+    "name": "Martha “Mattie” Tyson (Rose / Ross)",
     "years": "1863–1956",
     "place": "Wisconsin → Indiana",
     "parents": [],
-    "status": "probable",
+    "status": "documented",
     "refs": [
       "herbert",
-      "mattie"
+      "mattie",
+      "tyson1960",
+      "tyson1900",
+      "tyson1881",
+      "tyson1908",
+      "tyson1943"
     ],
-    "note": "Listed as Herbert’s mother. Maiden surname and spouse not confirmed.",
-    "event": "",
-    "audit": "Provisional link; further records needed"
+    "note": "Herbert’s mother and Samuel’s wife, born July 1863 in Wisconsin according to the 1900 census. The 1881 marriage register in Sturgis appears to name the bride Mattie/Hattie H. Rose; the death certificate of her son says Mattie Ross. The 1908 marriage index for Herbert gives a conflicting mother’s name, Marie Cotton. In the 1900 census she reported four children, two living: Herbert and Burton are listed at home. Her maiden surname and parents remain unproved; the 1956 death year is from the earlier cemetery compilation.",
+    "event": "The 1900 census preserves a poignant detail: she had borne four children, of whom two were living.",
+    "audit": "Record evidence checked, 27 Dec 2026",
+    "evidenceWarning": "Mother of Herbert is supported by census and death certificate. Rose, Ross and the conflicting Cotton index must not be treated as a settled birth surname.",
+    "gaps": [
+      "Inspect the original 1908 marriage registration and Mattie’s 1956 death certificate. Locate her Wisconsin birth or childhood census records before assigning parents."
+    ],
+    "knownChildren": [
+      "Herbert Ross Tyson",
+      "Burton Tyson"
+    ],
+    "facts": [
+      [
+        "Birth",
+        "July 1863, Wisconsin (1900 census)"
+      ],
+      [
+        "Marriage",
+        "5 May 1881, Sturgis, Michigan"
+      ],
+      [
+        "Children reported in 1900",
+        "4 born, 2 surviving"
+      ]
+    ]
   },
   "jwbow": {
     "id": "jwbow",
     "name": "John Wesley Bowman",
-    "years": "1841–1884",
-    "place": "Butler, IN",
+    "years": "c. 1841–1843 – 1884",
+    "place": "Ohio → Michigan → Indiana",
     "parents": [
       "spbow",
       "sophias"
     ],
-    "status": "probable",
+    "status": "documented",
     "refs": [
       "berthab",
-      "jwbow"
+      "jwbow",
+      "bowman1964",
+      "bowman1879",
+      "bowman1850",
+      "bowmanHeadstone",
+      "bowmanService",
+      "bowmanRegiment"
     ],
-    "note": "Listed as Bertha’s father and son of Simon Peter and Sophia Bowman.",
-    "event": "",
-    "audit": "Provisional link; further records needed"
+    "note": "Bertha’s father, identified in her 1964 death certificate index. Born in Ashland County, Ohio according to his 1879 marriage index; age 9 in 1850 suggests about 1841, while age 36 at his marriage suggests 1843. Married Lydia Baker July 3, 1879 at Ovid, Michigan. He served as a private in Company D, 142nd Indiana Infantry during the Civil War. The service index records enlistment from Spencerville, Indiana on October 13, 1864 and discharge July 14, 1865 in Nashville, Tennessee. A government headstone card records his death March 18, 1884, Butler burial and the same unit. The 1850 census places John in Peter and Sophia Bowman’s household, supporting but not proving their parentage.",
+    "event": "Union Army veteran: Private, Company D, 142nd Indiana Infantry. His regiment served at Nashville, including the Battle of Nashville; his individual presence at that battle is not established.",
+    "audit": "Record evidence checked, 27 Dec 2026",
+    "facts": [
+      [
+        "Military service",
+        "Company D, 142nd Indiana Infantry"
+      ],
+      [
+        "Enlisted",
+        "13 October 1864"
+      ],
+      [
+        "Discharged",
+        "14 July 1865, Nashville, Tennessee"
+      ],
+      [
+        "Marriage",
+        "3 July 1879, Ovid, Michigan"
+      ],
+      [
+        "Died",
+        "18 March 1884, buried Butler, Indiana"
+      ]
+    ],
+    "gaps": [
+      "Locate John’s full service/pension file and a record explicitly identifying Peter and Sophia as his parents."
+    ],
+    "evidenceWarning": "Bertha’s father and the military records are source-supported; John’s own parents remain probable, not documented."
   },
   "lydiab": {
     "id": "lydiab",
     "name": "Lydia Ellen Baker",
     "years": "1860–1935",
-    "place": "Indiana",
+    "place": "Ashland County, OH → Ovid, MI → Butler, IN",
     "parents": [],
-    "status": "probable",
+    "status": "documented",
     "refs": [
       "berthab",
-      "lydiab"
+      "lydiab",
+      "bowman1964",
+      "bowman1900",
+      "bowman1879"
     ],
-    "note": "Listed as Bertha’s mother. Parents remain open.",
-    "event": "",
-    "audit": "Provisional link; further records needed"
+    "note": "Bertha’s mother is recorded as Lydia Baker in the 1964 death certificate index. The 1879 marriage index identifies Lydia Baker, aged 19, from Ashland County, Ohio, resident in Ovid, Michigan, marrying John W. Bowman. The 1900 census identifies Lydia as household head and Bertha as her daughter in Wilmington Township, Indiana, after John died in 1884. Lydia’s 1935 death year and Ellen middle name remain from earlier cemetery sources; her parents are not yet documented.",
+    "event": "In 1900, the census shows Lydia heading her own household with her teenage daughter Bertha.",
+    "audit": "Record evidence checked, 27 Dec 2026",
+    "facts": [
+      [
+        "Marriage",
+        "3 July 1879, Ovid, Michigan"
+      ],
+      [
+        "1900",
+        "Head of household with daughter Bertha"
+      ]
+    ],
+    "gaps": [
+      "Inspect Lydia’s death certificate, childhood censuses and marriage record for her parents."
+    ]
   },
   "spbow": {
     "id": "spbow",
@@ -2071,11 +2191,15 @@ const P = {
     "status": "probable",
     "refs": [
       "spbow",
-      "jwbow"
+      "jwbow",
+      "bowman1850"
     ],
-    "note": "Linked to John Wesley Bowman by cemetery compilation; earlier parents not verified.",
+    "note": "Linked to John Wesley Bowman by cemetery compilation; earlier parents not verified. The 1850 census index places nine-year-old John in Peter and Sophia’s household in Jackson Township, DeKalb County, Indiana; the census does not specify parent-child relationships. Retain this link as probable pending a will, baptism, or other direct relationship record.",
     "event": "",
-    "audit": "Provisional link; further records needed"
+    "audit": "Record evidence checked, 27 Dec 2026",
+    "gaps": [
+      "Find a contemporary record explicitly identifying John as their son; verify earlier parentage."
+    ]
   },
   "sophias": {
     "id": "sophias",
@@ -2086,11 +2210,15 @@ const P = {
     "status": "probable",
     "refs": [
       "sophia",
-      "jwbow"
+      "jwbow",
+      "bowman1850"
     ],
-    "note": "Linked to John Wesley Bowman by cemetery compilation.",
+    "note": "Linked to John Wesley Bowman by cemetery compilation. The 1850 census index places nine-year-old John in Peter and Sophia’s household in Jackson Township, DeKalb County, Indiana; the census does not specify parent-child relationships. Retain this link as probable pending a will, baptism, or other direct relationship record.",
     "event": "",
-    "audit": "Provisional link; further records needed"
+    "audit": "Record evidence checked, 27 Dec 2026",
+    "gaps": [
+      "Find a contemporary record explicitly identifying John as their son; verify earlier parentage."
+    ]
   },
   "donjuanblair": {
     "id": "donjuanblair",
@@ -7354,6 +7482,130 @@ const P = {
     "gaps": [
       "Verify this individual’s identity and parent-child relationship from original or reliable historical evidence.",
       "The signed 1949 SAR application now strongly supports the John-to-John bridge; underlying records and later Scottish links remain unproved."
+    ]
+  },
+  "samueltyson": {
+    "id": "samueltyson",
+    "name": "Samuel H. Tyson",
+    "years": "1861–1943",
+    "place": "Kalamazoo, MI → Butler, IN",
+    "parents": [
+      "johnwtyson",
+      "louisapike"
+    ],
+    "status": "documented",
+    "refs": [
+      "tyson1960",
+      "tyson1900",
+      "tyson1881",
+      "tyson1943",
+      "tyson1880",
+      "tyson1870"
+    ],
+    "note": "Born December 4, 1861 in Kalamazoo, Michigan; died August 19, 1943 in Butler, Indiana. The 1880 census identifies him as John W. Tyson’s son; his indexed death certificate names John W. Tyson and Louisa Pike. He married a Wisconsin-born woman whose name appears as Mattie/Hattie H. Rose in Sturgis in 1881, when he was 19, a butcher living in Butler. By 1900 he was a meat cutter, renting a home on Grace Street with Martha and their two surviving children. Herbert’s original death certificate confirms Samuel’s paternity.",
+    "event": "From Kalamazoo to Butler: a teenage butcher built his working life in the Indiana community where successive generations of this family lived.",
+    "audit": "Record evidence checked, 27 Dec 2026",
+    "facts": [
+      [
+        "Born",
+        "4 December 1861, Kalamazoo, Michigan (death index)"
+      ],
+      [
+        "Occupation",
+        "Butcher / meat cutter"
+      ],
+      [
+        "Marriage",
+        "5 May 1881, Sturgis, Michigan"
+      ],
+      [
+        "Died",
+        "19 August 1943, Butler, Indiana (death index)"
+      ]
+    ],
+    "knownChildren": [
+      "Herbert Ross Tyson",
+      "Burton Tyson"
+    ]
+  },
+  "johnwtyson": {
+    "id": "johnwtyson",
+    "name": "John W. Tyson",
+    "years": "Born c. 1832–1833",
+    "place": "Canada → Kalamazoo, MI → Butler, IN",
+    "parents": [],
+    "status": "documented",
+    "refs": [
+      "tyson1943",
+      "tyson1880",
+      "tyson1870",
+      "tyson1900"
+    ],
+    "note": "Father of Samuel H. Tyson. The 1880 census indexes Samuel as his son, the 1943 death certificate index names John W. Tyson as Samuel’s father, and the 1870 household places the family in Kalamazoo. John was described as 47 and born in Canada in 1880; Samuel’s 1900 census specifies his father was born in English-speaking Canada. This gives a documented international birthplace clue, not a verified Canadian town or immigration date. Death date and parents remain open.",
+    "event": "The Tyson family’s recorded roots reach Canada, before the household moved between Michigan and Indiana.",
+    "audit": "Record evidence checked, 27 Dec 2026",
+    "facts": [
+      [
+        "Birthplace",
+        "Canada (1880 census; English-speaking Canada in son’s 1900 census)"
+      ],
+      [
+        "1870",
+        "Kalamazoo, Michigan"
+      ],
+      [
+        "1880",
+        "North Street, Butler, Indiana"
+      ]
+    ],
+    "knownChildren": [
+      "Samuel H. Tyson",
+      "John W. Tyson",
+      "Frederick Tyson",
+      "Ernest Tyson"
+    ],
+    "gaps": [
+      "Locate Canadian birth/church records, marriage to Louisa, and death/burial records. Distinguish the elder John W. Tyson from his son of the same name."
+    ]
+  },
+  "louisapike": {
+    "id": "louisapike",
+    "name": "Louisa M. Pike",
+    "years": "Born c. 1841–1845",
+    "place": "New York → Kalamazoo, MI → Butler, IN",
+    "parents": [],
+    "status": "documented",
+    "refs": [
+      "tyson1943",
+      "tyson1880",
+      "tyson1870",
+      "tyson1900"
+    ],
+    "note": "Samuel’s mother is named Louisa Pike in his 1943 death certificate index. Louisa M. Tyson was recorded as John’s wife in 1880; Samuel was in their household as a son. The 1870 census gives her age as 29, and the 1880 index suggests 35, so her exact birth year is unresolved. New York birthplace aligns with Samuel’s 1900 census report of his mother’s birthplace. The family lived in Kalamazoo in 1870 and Butler by 1880. Her parents and death date remain unknown.",
+    "event": "A New York-born woman whose family moved through Michigan to Indiana, raising at least four sons recorded in the 1880 household.",
+    "audit": "Record evidence checked, 27 Dec 2026",
+    "facts": [
+      [
+        "Birthplace",
+        "New York"
+      ],
+      [
+        "1870",
+        "Age 29, Kalamazoo, Michigan"
+      ],
+      [
+        "1880",
+        "Wife of John W. Tyson, Butler, Indiana"
+      ]
+    ],
+    "knownChildren": [
+      "Samuel H. Tyson",
+      "John W. Tyson",
+      "Frederick Tyson",
+      "Ernest Tyson"
+    ],
+    "gaps": [
+      "Find a marriage record identifying Louisa’s parents or maiden-name documentation and a death record. Resolve inconsistent ages."
     ]
   }
 };
