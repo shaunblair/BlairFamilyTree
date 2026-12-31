@@ -65,14 +65,6 @@ const YEARBOOK_PART2={
       "local_path": "Records/Yearbooks/1955_Don_Blair_Baseball_History_Page.jpg",
       "offline_status": "Local full page scan"
     },
-    "yearbookPart2_freida1955portrait": {
-      "title": "Freida Moore — 1955 sophomore portrait",
-      "type": "U.S., School Yearbooks, 1900–2016 — Yearbook portrait",
-      "url": "https://www.ancestry.com/imageviewer/collections/1265/images/sid_25171_1955_0026?pId=401386399",
-      "detail": "Butler High School, 1955 (image 26 of 88). Ancestry indexes Freida Moore as a sophomore in this edition. Name, town and school chronology fit the existing family records. Downloaded from Ancestry on 31 December 2026.",
-      "local_path": "Images/Yearbooks/1955_Freida_Moore_Sophomore_Portrait.jpg",
-      "offline_status": "Local original photo excerpt"
-    },
     "yearbookPart2_freida1955band": {
       "title": "Freida Moore — 1955 school band",
       "type": "U.S., School Yearbooks, 1900–2016 — Yearbook group photograph",
@@ -212,19 +204,6 @@ const YEARBOOK_PART2={
       "doc": true
     },
     {
-      "id": "yearbookPart2_freida1955portrait",
-      "title": "Freida Moore — 1955 sophomore portrait",
-      "kind": "Yearbook portrait",
-      "source": "yearbookPart2_freida1955portrait",
-      "caption": "Butler High School, 1955 (image 26 of 88). Ancestry indexes Freida Moore as a sophomore in this edition. Name, town and school chronology fit the existing family records. Downloaded from Ancestry on 31 December 2026.",
-      "people": [
-        "freida"
-      ],
-      "image": "Images/Yearbooks/1955_Freida_Moore_Sophomore_Portrait.jpg",
-      "preview": "assets/previews/1955_Freida_Moore_Sophomore_Portrait.jpg",
-      "doc": false
-    },
-    {
       "id": "yearbookPart2_freida1955band",
       "title": "Freida Moore — 1955 school band",
       "kind": "Yearbook group photograph",
@@ -277,7 +256,7 @@ if (typeof P !== 'undefined') {
   };
   if(P.don && P.don.facts) P.don.facts=P.don.facts.map(([k,v])=>[k==='1954 baseball'?'1954 yearbook account':k,k==='Co-parent'?'Freida Mae Moore':v]);
   append('don','The 1955 senior yearbook adds an individual portrait, class officers and varsity team photographs, and full pages preserving the captions. Don served as senior class vice-president and was listed as Festival King; his school activities included basketball, baseball and track. The baseball account describes him as a leading hitter and left fielder. A 1953 vocational classroom photo names him as a mechanical drawing student. A family-supplied newspaper marriage-license announcement independently names him as Don Edward Blair and records that he was serving with the U.S. Marine Corps. This does not by itself establish his service dates or actual marriage date.',[['1955 senior class','Vice-president; Festival King'],['1954 baseball season (1955 yearbook)','Leading hitter and left fielder; second consecutive Tri-County championship'],['1953 vocational class','Mechanical drawing'],['Newspaper license notice','U.S. Marine Corps; publication date not established']]);
-  append('freida','Her 1955 sophomore portrait and additional band photo now join the 1954 and 1956 images. The 1955 band page describes performances at the Indiana State Fair and Auburn Fair and musical contest participation; it does not establish her attendance individually. The supplied newspaper marriage-license clipping explicitly names her Freida Mae Moore and identifies her occupation as a secretary in Butler. The newspaper title and date are still unknown; the notice is not a marriage certificate.',[['1955 school portrait','Sophomore, Butler High School'],['1954–1956','School band, named in yearbook captions across three editions'],['Newspaper license notice','Freida Mae Moore; secretary in Butler']]);
+  append('freida','Her 1955 band photo joins the 1954 and 1956 band images. The family has rejected the previously attributed 1955 individual yearbook portrait (image 26 of 88); it was misidentified and has been removed. Do not reuse that portrait. The 1955 band page describes performances at the Indiana State Fair and Auburn Fair and musical contest participation; it does not establish her attendance individually. The supplied newspaper marriage-license clipping explicitly names her Freida Mae Moore and identifies her occupation as a secretary in Butler. The newspaper title and date are still unknown; the notice is not a marriage certificate.',[['1954–1956','School band, named in yearbook captions across three editions'],['Newspaper license notice','Freida Mae Moore; secretary in Butler']]);
   // Compare the family-maintained Ancestry tree with the underlying evidence. Preserve uncertainties.
   const review='ancestryBlairTreeReview20261231';
   const compare=(id,note,facts=[])=>append(id,note,facts,[review]);
