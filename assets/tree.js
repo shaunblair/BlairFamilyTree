@@ -66,7 +66,7 @@ function openArchive(m){
 }
 function archiveFigure(m){
   const caption=el('figcaption',{},[el('div',{class:'archive-label',text:m.kind}),el('strong',{text:m.title}),el('div',{text:m.caption}),sourceLink(sources[m.source])]);
-  if(m.license)caption.append(' · ',el('a',{href:'Source_Catalog.html#blairCastlePhoto',target:'_blank',rel:'noreferrer',text:'CC BY-SA 4.0'}));
+  if(m.license)caption.append(' · ',el('a',{href:m.license,target:'_blank',rel:'noreferrer',text:m.license.includes('/publicdomain/')?'Public domain':(m.license.includes('/by-sa/4.0/')?'CC BY-SA 4.0':'Image license')}));
   const thumb=el('img',{alt:m.title,loading:'lazy',decoding:'async'});
   const action=el('span',{class:'archive-action',text:'Open image · inspect at full resolution'});
   let triedOriginal=!m.preview;
